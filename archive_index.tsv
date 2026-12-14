@@ -1,0 +1,1164 @@
+﻿source	accession	title_or_sample	query	n_runs_or_file_or_type
+SRA	36865939	liver_C1	sra,sra2	SRR31968269
+SRA	36865938	NMR_muscle_C3	sra,sra2	SRR31968270
+SRA	36865937	NMR_muscle_C2	sra,sra2	SRR31968271
+SRA	36865936	NMR_muscle_C1	sra,sra2	SRR31968272
+SRA	36865935	NMR_muscle_E3	sra,sra2	SRR31968273
+SRA	36865934	liver_E3	sra,sra2	SRR31968274
+SRA	36865933	NMR_muscle_E2	sra,sra2	SRR31968275
+SRA	36865932	NMR_muscle_E1	sra,sra2	SRR31968276
+SRA	36865931	NMR_heart_C3	sra,sra2	SRR31968277
+SRA	36865930	NMR_heart_C2	sra,sra2	SRR31968278
+SRA	36865929	NMR_heart_C1	sra,sra2	SRR31968279
+SRA	36865928	NMR_heart_E3	sra,sra2	SRR31968280
+SRA	36865927	NMR_heart_E2	sra,sra2	SRR31968281
+SRA	36865926	NMR_heart_E1	sra,sra2	SRR31968282
+SRA	36865925	kidney_C3	sra,sra2	SRR31968283
+SRA	36865924	kidney_C2	sra,sra2	SRR31968284
+SRA	36865923	kidney_C1	sra,sra2	SRR31968285
+SRA	36865922	kidney_E3	sra,sra2	SRR31968286
+SRA	36865921	kidney_E2	sra,sra2	SRR31968287
+SRA	36865920	kidney_E1	sra,sra2	SRR31968288
+SRA	36865919	liver_C3	sra,sra2	SRR31968289
+SRA	36865918	liver_C2	sra,sra2	SRR31968290
+SRA	36865917	liver_E2	sra,sra2	SRR31968291
+SRA	36865916	liver_E1	sra,sra2	SRR31968292
+SRA	31753677	GSM8059654: AB_84, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841066
+SRA	31753676	GSM8059653: AB_83, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841067
+SRA	31753675	GSM8059652: AB_82, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841068
+SRA	31753674	GSM8059651: AB_81, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841069
+SRA	31753673	GSM8059650: AB_80, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841070
+SRA	31753672	GSM8059649: AB_79, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841071
+SRA	31753671	GSM8059648: AB_78, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841072
+SRA	31753670	GSM8059647: AB_77, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841073
+SRA	31753669	GSM8059646: AB_76, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841074
+SRA	31753668	GSM8059645: AB_75, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841075
+SRA	31753667	GSM8059644: AB_74, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841076
+SRA	31753666	GSM8059643: AB_73, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841077
+SRA	31753665	GSM8059642: AB_72, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841078
+SRA	31753664	GSM8059641: AB_71, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841079
+SRA	31753663	GSM8059640: AB_70, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841080
+SRA	31753662	GSM8059639: AB_69, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841081
+SRA	31753661	GSM8059638: AB_68, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841082
+SRA	31753660	GSM8059637: AB_67, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841083
+SRA	31753659	GSM8059636: AB_66, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841084
+SRA	31753658	GSM8059635: AB_65, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841085
+SRA	31753657	GSM8059634: AB_64, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841086
+SRA	31753656	GSM8059633: AB_63, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841087
+SRA	31753655	GSM8059632: AB_62, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841088
+SRA	31753654	GSM8059631: AB_61, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841089
+SRA	31753653	GSM8059630: AB_60, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841090
+SRA	31753652	GSM8059629: AB_59, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841091
+SRA	31753651	GSM8059628: AB_58, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841092
+SRA	31753650	GSM8059627: AB_57, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841093
+SRA	31753649	GSM8059626: AB_56, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841094
+SRA	31753648	GSM8059625: AB_55, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841095
+SRA	31753647	GSM8059624: AB_54, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841096
+SRA	31753646	GSM8059623: AB_53, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841097
+SRA	31753645	GSM8059622: AB_52, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841098
+SRA	31753644	GSM8059621: AB_51, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841099
+SRA	31753643	GSM8059620: AB_50, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841100
+SRA	31753642	GSM8059619: AB_49, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841101
+SRA	31753641	GSM8059618: AB_48, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841102
+SRA	31753640	GSM8059617: AB_47, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841103
+SRA	31753639	GSM8059616: AB_46, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841104
+SRA	31753638	GSM8059615: AB_45, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841105
+SRA	31753637	GSM8059614: AB_44, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841106
+SRA	31753636	GSM8059613: AB_43, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841107
+SRA	31753635	GSM8059612: AB_42, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841108
+SRA	31753634	GSM8059611: AB_41, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841109
+SRA	31753633	GSM8059610: AB_40, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841110
+SRA	31753632	GSM8059609: AB_39, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841111
+SRA	31753631	GSM8059608: AB_38, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841112
+SRA	31753630	GSM8059607: AB_37, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841113
+SRA	31753629	GSM8059606: AB_36, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841114
+SRA	31753628	GSM8059605: AB_35, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841115
+SRA	31753627	GSM8059604: AB_34, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841116
+SRA	31753626	GSM8059603: AB_33, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841117
+SRA	31753625	GSM8059602: AB_32, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841118
+SRA	31753624	GSM8059601: AB_31, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841119
+SRA	31753623	GSM8059600: AB_30, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841120
+SRA	31753622	GSM8059599: AB_29, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841121
+SRA	31753621	GSM8059598: AB_28, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841122
+SRA	31753620	GSM8059597: AB_27, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841123
+SRA	31753619	GSM8059596: AB_26, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841124
+SRA	31753618	GSM8059595: AB_25, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841125
+SRA	31753617	GSM8059594: AB_24, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841126
+SRA	31753616	GSM8059593: AB_23, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841127
+SRA	31753615	GSM8059592: AB_22, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841128
+SRA	31753614	GSM8059591: AB_21, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841129
+SRA	31753613	GSM8059590: AB_20, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841130
+SRA	31753612	GSM8059589: AB_19, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841131
+SRA	31753611	GSM8059588: AB_18, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841132
+SRA	31753610	GSM8059587: AB_17, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841133
+SRA	31753609	GSM8059586: AB_16, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841134
+SRA	31753608	GSM8059585: AB_15, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841135
+SRA	31753607	GSM8059584: AB_14, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841136
+SRA	31753606	GSM8059583: AB_13, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841137
+SRA	31753605	GSM8059582: AB_12, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841138
+SRA	31753604	GSM8059581: AB_11, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841139
+SRA	31753603	GSM8059580: AB_10, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841140
+SRA	31753602	GSM8059579: AB_9, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841141
+SRA	31753601	GSM8059578: AB_8, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841142
+SRA	31753600	GSM8059577: AB_7, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841143
+SRA	31753599	GSM8059576: AB_6, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841144
+SRA	31753598	GSM8059575: AB_5, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841145
+SRA	31753597	GSM8059574: AB_4, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841146
+SRA	31753596	GSM8059573: AB_3, small RNA, Pancreas; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841147
+SRA	31753595	GSM8059572: AB_2, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841148
+SRA	31753594	GSM8059571: AB_1, small RNA, Colorectal; Homo sapiens; ncRNA-Seq	sra,sra2	SRR27841149
+SRA	28616425	GSM7666883: 231 EV, small RNAs; Homo sapiens; miRNA-Seq	sra,sra2	SRR25447982
+SRA	28616424	GSM7666882: 10A EV, small RNAs; Homo sapiens; miRNA-Seq	sra,sra2	SRR25447983
+SRA	25930644	GSM6892280: patient 5 with cachexia; Homo sapiens; RNA-Seq	sra	SRR22878603
+SRA	25930643	GSM6892279: patient 4 with cachexia; Homo sapiens; RNA-Seq	sra	SRR22878604
+SRA	25930642	GSM6892278: patient 3 with cachexia; Homo sapiens; RNA-Seq	sra	SRR22878605
+SRA	25930641	GSM6892277: patient 2 without cachexia; Homo sapiens; RNA-Seq	sra	SRR22878606
+SRA	25930640	GSM6892276: patient 1 without cachexia; Homo sapiens; RNA-Seq	sra	SRR22878607
+SRA	25036534	GSM6696671: Deadaptor Noncachexia5; Homo sapiens; RNA-Seq	sra	SRR22091145
+SRA	25036533	GSM6696670: Deadaptor Noncachexia4; Homo sapiens; RNA-Seq	sra	SRR22091143
+SRA	25036532	GSM6696669: Deadapator Cachexia6; Homo sapiens; RNA-Seq	sra	SRR22091141
+SRA	25036531	GSM6696668: Deadapator Cachexia5; Homo sapiens; RNA-Seq	sra	SRR22091140
+SRA	25036530	GSM6696667: Deadapator Cachexia4; Homo sapiens; RNA-Seq	sra	SRR22091138
+SRA	25036529	GSM6696666: Noncachexia5; Homo sapiens; RNA-Seq	sra	SRR22091137
+SRA	25036528	GSM6696665: Noncachexia4; Homo sapiens; RNA-Seq	sra	SRR22091135
+SRA	25036527	GSM6696664: Cachexia6; Homo sapiens; RNA-Seq	sra	SRR22091134
+SRA	25036526	GSM6696663: Cachexia5; Homo sapiens; RNA-Seq	sra	SRR22091132
+SRA	25036525	GSM6696662: Cachexia4; Homo sapiens; RNA-Seq	sra	SRR22091131
+SRA	14363991	GSM5287696: Noncachexia3; Homo sapiens; RNA-Seq	sra	SRR14476446,SRR14476447
+SRA	14363990	GSM5287695: Noncachexia2; Homo sapiens; RNA-Seq	sra	SRR14476444,SRR14476445
+SRA	14363989	GSM5287694: Noncachexia1; Homo sapiens; RNA-Seq	sra	SRR14476442,SRR14476443
+SRA	14363988	GSM5287693: Cachexia3; Homo sapiens; RNA-Seq	sra	SRR14476440,SRR14476441
+SRA	14363987	GSM5287692: Cachexia2; Homo sapiens; RNA-Seq	sra	SRR14476438,SRR14476439
+SRA	14363986	GSM5287691: Cachexia1; Homo sapiens; RNA-Seq	sra	SRR14476436,SRR14476437
+SRA	12999688	GSM5035447: Plasma MVs - C26 rep6; Mus musculus; ncRNA-Seq	sra,sra2	SRR13530884,SRR13530885
+SRA	12999687	GSM5035446: Plasma MVs - C26 rep5; Mus musculus; ncRNA-Seq	sra,sra2	SRR13530880,SRR13530881
+SRA	12999686	GSM5035445: Plasma MVs - C26 rep4; Mus musculus; ncRNA-Seq	sra,sra2	SRR13530876,SRR13530877
+SRA	12999685	GSM5035444: Plasma MVs - C26 rep3; Mus musculus; ncRNA-Seq	sra,sra2	SRR13530872,SRR13530873
+SRA	12999684	GSM5035443: Plasma MVs - C26 rep2; Mus musculus; ncRNA-Seq	sra,sra2	SRR13530868,SRR13530869
+SRA	12999683	GSM5035442: Plasma MVs - C26 rep1; Mus musculus; ncRNA-Seq	sra,sra2	SRR13530864,SRR13530865
+SRA	10732440	RNAseq of grapevine : virus-symptomed leaves	sra	SRR11671579
+SRA	10670687	RNA seq of grapevine : virus-symptomed leaves	sra	SRR11622355
+SRA	10112821	GSM4317651: LLC6 [miRNA]; Mus musculus; miRNA-Seq	sra,sra2	SRR11096032
+SRA	10112820	GSM4317650: LLC5 [miRNA]; Mus musculus; miRNA-Seq	sra,sra2	SRR11096031
+SRA	10112819	GSM4317649: LLC3 [miRNA]; Mus musculus; miRNA-Seq	sra,sra2	SRR11096030
+SRA	10112818	GSM4317648: LLC2 [miRNA]; Mus musculus; miRNA-Seq	sra,sra2	SRR11096029
+SRA	10112817	GSM4317647: LLC1 [miRNA]; Mus musculus; miRNA-Seq	sra,sra2	SRR11096028
+SRA	10112816	GSM4317646: Control 4 [miRNA]; Mus musculus; miRNA-Seq	sra,sra2	SRR11096027
+SRA	10112815	GSM4317645: Control 3 [miRNA]; Mus musculus; miRNA-Seq	sra,sra2	SRR11096026
+SRA	10112814	GSM4317644: Control 2 [miRNA]; Mus musculus; miRNA-Seq	sra,sra2	SRR11096025
+SRA	10112813	GSM4317643: Control 1 [miRNA]; Mus musculus; miRNA-Seq	sra,sra2	SRR11096024
+SRA	9144982	GSM4109440: XCC51; Mus musculus; RNA-Seq	sra	SRR10233418
+SRA	9144981	GSM4109439: XCC48; Mus musculus; RNA-Seq	sra	SRR10233417
+SRA	9144980	GSM4109438: XCC39; Mus musculus; RNA-Seq	sra	SRR10233416
+SRA	9144979	GSM4109437: XCC17; Mus musculus; RNA-Seq	sra	SRR10233415
+SRA	9144978	GSM4109436: XCC13; Mus musculus; RNA-Seq	sra	SRR10233414
+SRA	9144977	GSM4109435: XCC44; Mus musculus; RNA-Seq	sra	SRR10233413
+SRA	9144976	GSM4109434: XCC40; Mus musculus; RNA-Seq	sra	SRR10233412
+SRA	9144975	GSM4109433: XCC35; Mus musculus; RNA-Seq	sra	SRR10233411
+SRA	9144974	GSM4109432: XCC23; Mus musculus; RNA-Seq	sra	SRR10233410
+SRA	9144973	GSM4109431: XCC18; Mus musculus; RNA-Seq	sra	SRR10233409
+SRA	9144972	GSM4109430: XCC16; Mus musculus; RNA-Seq	sra	SRR10233408
+SRA	9144971	GSM4109429: XCC47; Mus musculus; RNA-Seq	sra	SRR10233407
+SRA	9144970	GSM4109428: XCC38; Mus musculus; RNA-Seq	sra	SRR10233406
+SRA	9144969	GSM4109427: XCC20; Mus musculus; RNA-Seq	sra	SRR10233405
+SRA	9144968	GSM4109426: XCC14; Mus musculus; RNA-Seq	sra	SRR10233404
+SRA	9144967	GSM4109425: XCC05; Mus musculus; RNA-Seq	sra	SRR10233403
+SRA	9144966	GSM4109424: XCC43; Mus musculus; RNA-Seq	sra	SRR10233402
+SRA	9144965	GSM4109423: XCC28; Mus musculus; RNA-Seq	sra	SRR10233401
+SRA	9144964	GSM4109422: XCC27; Mus musculus; RNA-Seq	sra	SRR10233400
+SRA	9144963	GSM4109421: XCC25; Mus musculus; RNA-Seq	sra	SRR10233399
+SRA	9144962	GSM4109420: XCC62; Mus musculus; RNA-Seq	sra	SRR10233398
+SRA	9144961	GSM4109419: XCC61; Mus musculus; RNA-Seq	sra	SRR10233397
+SRA	9144960	GSM4109418: XCC11; Mus musculus; RNA-Seq	sra	SRR10233396
+SRA	9144959	GSM4109417: XCC02; Mus musculus; RNA-Seq	sra	SRR10233395
+SRA	9144958	GSM4109416: XCC01; Mus musculus; RNA-Seq	sra	SRR10233394
+SRA	9144957	GSM4109415: XCC52; Mus musculus; RNA-Seq	sra	SRR10233393
+SRA	9144956	GSM4109414: XCC49; Mus musculus; RNA-Seq	sra	SRR10233392
+SRA	9144955	GSM4109413: XCC42; Mus musculus; RNA-Seq	sra	SRR10233391
+SRA	9144954	GSM4109412: XCC12; Mus musculus; RNA-Seq	sra	SRR10233390
+SRA	9144953	GSM4109411: XCC07; Mus musculus; RNA-Seq	sra	SRR10233389
+SRA	9144952	GSM4109410: XCC03; Mus musculus; RNA-Seq	sra	SRR10233388
+SRA	8500256	GSM3931662: C017_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655447
+SRA	8500255	GSM3931661: C016_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655446
+SRA	8500254	GSM3931660: C014_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655445
+SRA	8500253	GSM3931659: C013_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655444
+SRA	8500252	GSM3931658: C011_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655443
+SRA	8500251	GSM3931657: C010_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655442
+SRA	8500250	GSM3931656: C009_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655441
+SRA	8500249	GSM3931655: C005_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655440
+SRA	8500248	GSM3931654: C004_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655439
+SRA	8500247	GSM3931653: C003_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655438
+SRA	8500246	GSM3931652: M018_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655437
+SRA	8500245	GSM3931651: S031_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655436
+SRA	8500244	GSM3931650: S029_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655435
+SRA	8500243	GSM3931649: S028_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655434
+SRA	8500242	GSM3931648: S027_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655433
+SRA	8500241	GSM3931647: S025_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655432
+SRA	8500240	GSM3931646: S024_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655431
+SRA	8500239	GSM3931645: S023_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655430
+SRA	8500238	GSM3931644: S021_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655429
+SRA	8500237	GSM3931643: S020_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655428
+SRA	8500236	GSM3931642: S019_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655427
+SRA	8500235	GSM3931641: S018_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655426
+SRA	8500234	GSM3931640: S017_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655425
+SRA	8500233	GSM3931639: S015_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655424
+SRA	8500232	GSM3931638: S014_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655423
+SRA	8500231	GSM3931637: S012_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655422
+SRA	8500230	GSM3931636: S011_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655421
+SRA	8500229	GSM3931635: S009_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655420
+SRA	8500228	GSM3931634: S008_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655419
+SRA	8500227	GSM3931633: S007_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655418
+SRA	8500226	GSM3931632: S006_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655417
+SRA	8500225	GSM3931631: S005_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655416
+SRA	8500224	GSM3931630: S004_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655415
+SRA	8500223	GSM3931629: S002_Adipose; Homo sapiens; RNA-Seq	sra	SRR9655414
+SRA	8500222	GSM3931628: C017_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655413
+SRA	8500221	GSM3931627: C016_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655412
+SRA	8500220	GSM3931626: C014_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655411
+SRA	8500219	GSM3931625: C013_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655410
+SRA	8500218	GSM3931624: C011_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655409
+SRA	8500217	GSM3931623: C010_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655408
+SRA	8500216	GSM3931622: C009_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655407
+SRA	8500215	GSM3931621: C005_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655406
+SRA	8500214	GSM3931620: C004_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655405
+SRA	8500213	GSM3931619: C003_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655404
+SRA	8500212	GSM3931618: C001_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655403
+SRA	8500211	GSM3931617: S031_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655402
+SRA	8500210	GSM3931616: S029_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655401
+SRA	8500209	GSM3931615: S028_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655400
+SRA	8500208	GSM3931614: S027_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655399
+SRA	8500207	GSM3931613: S025_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655398
+SRA	8500206	GSM3931612: S024_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655397
+SRA	8500205	GSM3931611: S023_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655396
+SRA	8500204	GSM3931610: S020_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655395
+SRA	8500203	GSM3931609: S019_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655394
+SRA	8500202	GSM3931608: M018_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655393
+SRA	8500201	GSM3931607: S018_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655392
+SRA	8500200	GSM3931606: S017_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655391
+SRA	8500199	GSM3931605: S015_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655390
+SRA	8500198	GSM3931604: S014_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655389
+SRA	8500197	GSM3931603: S012_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655388
+SRA	8500196	GSM3931602: S011_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655387
+SRA	8500195	GSM3931601: S009_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655386
+SRA	8500194	GSM3931600: S008_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655385
+SRA	8500193	GSM3931599: S007_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655384
+SRA	8500192	GSM3931598: S006_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655383
+SRA	8500191	GSM3931597: S005_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655382
+SRA	8500190	GSM3931596: S004_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655381
+SRA	8500189	GSM3931595: S002_Muscle; Homo sapiens; RNA-Seq	sra	SRR9655380
+SRA	2055453	GSM1955650: Non-Cachectic controls [7409]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024373
+SRA	2055452	GSM1955649: Non-Cachectic controls [7359]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024372
+SRA	2055451	GSM1955648: Non-Cachectic controls [7353]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024371
+SRA	2055450	GSM1955647: Non-Cachectic controls [7347]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024370
+SRA	2055449	GSM1955646: Cachectic controls [7308]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024369
+SRA	2055448	GSM1955645: Non-Cachectic controls [7288]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024368
+SRA	2055447	GSM1955644: Non-Cachectic controls [7257]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024367
+SRA	2055446	GSM1955643: Non-Cachectic controls [7254]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024365
+SRA	2055445	GSM1955642: Non-Cachectic controls [7245]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024364
+SRA	2055444	GSM1955641: Non-Cachectic controls [7227]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024362
+SRA	2055443	GSM1955640: Non-Cachectic controls [7212]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024361
+SRA	2055442	GSM1955639: Non-Cachectic controls [7192]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024359
+SRA	2055441	GSM1955638: Cachectic controls [7156]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024358
+SRA	2055440	GSM1955637: Non-Cachectic controls [7139]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024357
+SRA	2055439	GSM1955636: Non-Cachectic controls [7135]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024356
+SRA	2055438	GSM1955635: Cachectic controls [7100]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024355
+SRA	2055437	GSM1955634: Non-Cachectic controls [7050]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024354
+SRA	2055436	GSM1955633: Cachectic controls [6189]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024353
+SRA	2055435	GSM1955632: Non-Cachectic controls [6147]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024352
+SRA	2055434	GSM1955631: Non-Cachectic controls [6144]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024351
+SRA	2055433	GSM1955630: Non-Cachectic controls [6142]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024350
+SRA	2055432	GSM1955629: Non-Cachectic controls [3027]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024349
+SRA	2055431	GSM1955628: Non-Cachectic controls [3016]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024348
+SRA	2055430	GSM1955627: Non-Cachectic controls [2066]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024347
+SRA	2055429	GSM1955626: Cachectic cases [5159]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024346
+SRA	2055428	GSM1955625: Cachectic cases [3053]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024345
+SRA	2055427	GSM1955624: Cachectic cases [7455]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024344
+SRA	2055426	GSM1955623: Cachectic cases [7183]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024343
+SRA	2055425	GSM1955622: Cachectic cases [7180]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024342
+SRA	2055424	GSM1955621: Cachectic cases [7173]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024341
+SRA	2055423	GSM1955620: Cachectic cases [7147]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024340
+SRA	2055422	GSM1955619: Cachectic cases [7056]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024339
+SRA	2055421	GSM1955618: Cachectic cases [6181]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024338
+SRA	2055420	GSM1955617: Cachectic cases [6170]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024337
+SRA	2055419	GSM1955616: Cachectic cases [5211]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024336
+SRA	2055418	GSM1955615: Cachectic cases [5186]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024335
+SRA	2055417	GSM1955614: Cachectic cases [5134]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024334
+SRA	2055416	GSM1955613: Cachectic cases [5128]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024333
+SRA	2055415	GSM1955612: Cachectic cases [5100]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024332
+SRA	2055414	GSM1955611: Cachectic cases [4219]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024331
+SRA	2055413	GSM1955610: Cachectic cases [4093]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024330
+SRA	2055412	GSM1955609: Cachectic cases [3005]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024329
+SRA	2055411	GSM1955608: Cachectic cases [3003]; Homo sapiens; ncRNA-Seq	sra,sra2	SRR5024328
+BioProject	PRJNA1334345	microRNA-22 Inhibition Stimulates Mitochondrial Homeostasis and Intracellular Degradation Pathways to Prevent Muscle Wasting	project	Mus musculus
+BioProject	PRJNA1236392	Molecular Subtypes of Human Skeletal Muscle in Cancer Cachexia	project,biop2	Rattus norvegicus
+BioProject	PRJNA1204180	Differential expression of microRNAs between health and cachectic naked mole rat	project	Heterocephalus glaber
+BioProject	PRJNA1072130	Molecular Subtypes of Human Skeletal Muscle in Cancer Cachexia	project,biop2	Homo sapiens
+BioProject	PRJNA1072128	Molecular Subtypes of Human Skeletal Muscle in Cancer Cachexia	project,biop2	Homo sapiens
+BioProject	PRJNA999655	Cancer-cell-secreted miR-204-5p induces leptin signaling pathway in white adipose tissue to promote cancer-associated cachexia	project,biop2	Homo sapiens
+BioProject	PRJNA915348	The evaluation of exosomal miRNA biomarkers for cachexia	project,biop2	Homo sapiens
+BioProject	PRJNA907817	Elucidating the role of miRNA in the modulation of Survival Motor Neuron (SMN) genes in both fibroblasts and firboblast-derived iPSCs.	project	Homo sapiens
+BioProject	PRJNA860089	Skeletal Muscle Transcriptome Is Affected By Age In Severely Burned Mice	project	Mus musculus
+BioProject	PRJNA728468	Transcriptome-wide maps of subcutaneous adipose tissues in cancer-associated cachexia and noncachexia patients	project,biop2	Homo sapiens
+BioProject	PRJNA607068	Skeletal muscle transcriptome profile in LLC mice model of cancer cachexia [miRNA-seq]	project,biop2	Mus musculus
+BioProject	PRJNA493642	microRNA expression in gastrocnemicus muscle of control, SB431542 treated and cachectic mice	project,biop2	Mus musculus
+BioProject	PRJNA380695	Comprehensive small RNA sequencing analysis in dystrophic serum and muscle	project	Mus musculus
+BioProject	PRJNA305200	Chronic binge alcohol administration dysregulates global regulatory gene networks associated with skeletal muscle wasting in simian immunodeficiency virus-infected macaques	project,biop2	Macaca mulatta
+BioProject	PRJNA304384	Small RNAome profiling from human skeletal muscle: Novel miRNAs and their targets associated with cancer cachexia	project,biop2	Homo sapiens
+BioProject	PRJNA229772	Differentially expressed genes involved in the regulation of muscle wasting during catabolic conditions	project,biop2	Mus musculus
+BioProject	PRJNA226597	miRNAs expression of soleus response to simulated microgravity	project	Rattus norvegicus
+BioProject	PRJNA224203	Involvement of miRNAs in the regulation of muscle wasting during catabolic conditions	project,biop2	Mus musculus
+BioProject	PRJNA145463	Expression data from H2K mouse myogenic precursor cells	project	Mus musculus
+BioProject	PRJNA135511	Aberrant brain miRNA target and miRISC gene expression in the anx/anx anorexia mouse model	project,biop2	Mus musculus
+BioProject	PRJNA128957	The Androgen Receptor Modulates Expression of Genes with Critical Roles in Muscle Development and Function	project	Homo sapiens
+BioProject	PRJNA121851	miRNA expression signatures for human stomach biopsy samples, H. pylori positive versus negative	project,biop2	Homo sapiens
+BioProject	PRJNA109749	Skeletal muscle transcriptome in ICU patients suffering from sepsis induced multiple organ failure	project	Homo sapiens
+BioProject	PRJNA724880	Amiloride ameliorates muscle wasting in cancer cachexia through inhibiting tumor-derived exosome release	biop2	Mus musculus
+BioProject	PRJNA587127	miRNA-seq from white blood cells of responders and non-responders (weight loss) to a hypocaloric mediterranean diet	biop2	Homo sapiens
+BioProject	PRJNA374349	Comparison of miRNA expression profile among the livers of C57BL/6J control mice, high fat diet (HFD) mice and metformin treated mice	biop2	Mus musculus
+BioProject	PRJNA358220	miRNA profiling in relapsed or metastatic HNSCC patients treated with cetuximab and platinum therapy	biop2	Homo sapiens
+ENA	PRJNA304384	Small RNAome profiling from human skeletal muscle: Novel miRNAs and their targets associated with cancer cachexia	ena	ncRNA-Seq 43
+ENA	PRJNA1072130	Molecular Subtypes of Human Skeletal Muscle in Cancer Cachexia	ena	ncRNA-Seq 84
+ENA	PRJNA1204180	Differential expression of microRNAs between health and cachectic naked mole rat	ena	miRNA-Seq 24
+ENA	PRJNA607068	Skeletal muscle transcriptome profile in LLC mice model of cancer cachexia [miRNA-seq]	ena	miRNA-Seq 9
+ENA	PRJNA1223466	HIF2-driven PTHrP Mediates Cachexia and Hypercalcemia in Renal Cell Carcinoma: Successful Treatment with HIF2 Inhibitors [polysome-seq]	ena	OTHER 6
+ENA	PRJNA999655	Cancer-cell-secreted miR-204-5p induces leptin signaling pathway in white adipose tissue to promote cancer-associated cachexia	ena	miRNA-Seq 2
+ENA	PRJNA1072130	Molecular Subtypes of Human Skeletal Muscle in Cancer Cachexia	ena3	ncRNA-Seq 84
+ENA	PRJNA304384	Small RNAome profiling from human skeletal muscle: Novel miRNAs and their targets associated with cancer cachexia	ena3	ncRNA-Seq 43
+ENA	PRJNA1204180	Differential expression of microRNAs between health and cachectic naked mole rat	ena3	miRNA-Seq 24
+ENA	PRJNA607068	Skeletal muscle transcriptome profile in LLC mice model of cancer cachexia [miRNA-seq]	ena3	miRNA-Seq 9
+ENA	PRJNA999655	Cancer-cell-secreted miR-204-5p induces leptin signaling pathway in white adipose tissue to promote cancer-associated cachexia	ena3	miRNA-Seq 2
+ENA	PRJNA1299414	Cancer cachexia induces senescent reprogramming of brown adipose tissue and pro-cachectic S100A9 secretion by adipocytes	ena3	RNA-Seq 8
+ENA	PRJNA551683	Modeling Human Cancer-induced Cachexia (Human)	ena3	RNA-Seq 20
+ENA	PRJNA551682	Modeling Human Cancer-induced Cachexia (Mouse)	ena3	RNA-Seq 31
+ENA	PRJNA553243	The muscle and adipose transcriptome data from patients with PDAC cachexia	ena3	RNA-Seq 68
+ENA	PRJNA915348	The evaluation of exosomal miRNA biomarkers for cachexia	ena3	RNA-Seq 5
+ENA	PRJNA921843	Tumor-derived exosomal miR-204 enhances white adipose tissue browning to promote cancer associated cachexia	ena3	RNA-Seq 9
+ENA	PRJNA1185256	Transcriptome data derived from muscle and brain in CT-26-induced mouse cancer cachexia models	ena3	RNA-Seq 12
+ENA	PRJNA1199535	The RNA-binding protein HuR impairs adipose tissue anabolism in pancreatic cancer cachexia	ena3	RNA-Seq 10
+ENA	PRJNA1208492	Full-Body Transcriptome Uncovers Hepatic Gluconeogenesis and PDK3 Upregulation as a Key Driver of Cancer Cachexia	ena3	RNA-Seq 10
+ENA	PRJNA1217823	Molecular characterization of cachexia in a novel head and neck cancer mouse model	ena3	RNA-Seq 8
+ENA	PRJNA1223465	Targeting of HIF2-driven cachexia in kidney cancer	ena3	RNA-Seq 12
+ENA	PRJNA1271088	Impact of Aerobic Training on Transcriptomic Changes in Skeletal Muscle of Rats with Cardiac Cachexia	ena3	RNA-Seq 24
+ENA	PRJNA1274150	Modeling cancer cachexia using esophageal squamous cell carcinoma organoid xenografts for anti-inflammatory drug repositioning	ena3	RNA-Seq 6
+ENA	PRJNA1285287	Transcriptomics data on muscle atrophy in the state of cancer cachexia, as well as the therapeutic effects of Astragalus membranaceus Decoction	ena3	RNA-Seq 9
+ENA	PRJNA1294291	Early adipose tissue wasting in a preclinicl model of human lung cancer cachexia	ena3	RNA-Seq 23
+ENA	PRJNA445244	Transciptomic analysis of cachectic muscles from metastatic allograft models	ena3	RNA-Seq 8
+ENA	PRJNA498701	Pharmaceutical reversal of Dkk1-induced LRP6 endocytosis prevents cancer cachexia and prolongs survival	ena3	RNA-Seq 9
+ENA	PRJNA508293	Muscle and adipose transcriptome in a mouse model of cachexia induced by orthotopic pancreatic cancer, with and without tumor-derived interleukin-6 (IL-6)	ena3	RNA-Seq 23
+ENA	PRJNA541009	mRNA seq for determining differential expression of mRNAs in the heart in cancer cachexia	ena3	RNA-Seq 8
+ENA	PRJNA545980	Paeonia lactiflora suppressed cancer-cachexia by downregulating muscular NF-?B signaling and muscle-specific E3 ubiquitin ligases in cancer-bearing mice.	ena3	RNA-Seq 8
+ENA	PRJEB60777	RNA-seq of gastrocnemius muscle of orthotopic lung cancer mice with cachexia and sham control.	ena3	RNA-Seq 8
+ENA	PRJEB60779	RNA-seq of vastus lateralis muscle biopsies of newly diagnosed treatment-naïve NSCLC patients with cachexia and age-matched and sex-matched healthy controls	ena3	RNA-Seq 16
+ENA	PRJEB61161	GDF15 antagonism limits severe heart failure and prevents cardiac cachexia in mice	ena3	RNA-Seq 24
+ENA	PRJNA575912	Overcoming Resistance to Anabolic SARM therapy in Experimental Cancer Cachexia with an HDAC Inhibitor	ena3	RNA-Seq 31
+ENA	PRJNA604025	Skeletal muscle transcriptome profile in LLC mice model of cancer cachexia.	ena3	RNA-Seq 10
+ENA	PRJNA645433	Whole hepatic transcriptomic analysis of C26 cachectic mice treated or not with cholestyramine	ena3	RNA-Seq 24
+ENA	PRJNA660636	Sex-specific Phenotypes modulated by activin in pancreatic cancer cachexia and mortality	ena3	RNA-Seq 39
+ENA	PRJNA694455	Oncometabolite D-2-hydroxyglutarate-dependent metabolic reprogramming induces skeletal muscle atrophy during cancer cachexia_2	ena3	RNA-Seq 12
+ENA	PRJNA698354	Blocking ActRIIB signaling and restoring appetite reverses cachexia and improves survival in mice with lung cancer	ena3	RNA-Seq 51
+ENA	PRJNA256142	PI3Kd Inhibition Modulates the Innate Inflammatory Response in Pancreatic Ductal Adenocarcinoma and Normalizes Aberrant Metabolism Associated with Cachexia	ena3	RNA-Seq 26
+ENA	PRJNA761403	Progressive development of melanoma-induced cachexia differentially impacts organ systems in mice [BAT RNA-seq]	ena3	RNA-Seq 62
+ENA	PRJNA761404	Progressive development of melanoma-induced cachexia differentially impacts organ systems in mice [LLC RNA-seq]	ena3	RNA-Seq 24
+ENA	PRJNA762086	Progressive development of melanoma-induced cachexia differentially impacts organ systems in mice [TA]	ena3	RNA-Seq 62
+ENA	PRJNA762858	Progressive development of melanoma-induced cachexia differentially impacts organ systems in mice [heart RNA-seq]	ena3	RNA-Seq 62
+ENA	PRJNA762912	Progressive development of melanoma-induced cachexia differentially impacts organ systems in mice [Liver RNA-seq]	ena3	RNA-Seq 62
+ENA	PRJNA763804	Progressive development of melanoma-induced cachexia differentially impacts organ systems in mice [GAS RNA-seq]	ena3	RNA-Seq 62
+ENA	PRJNA763806	Progressive development of melanoma-induced cachexia differentially impacts organ systems in mice [CER RNA-seq]	ena3	RNA-Seq 62
+ENA	PRJNA764540	Progressive development of melanoma-induced cachexia differentially impacts organ systems in mice [HIP]	ena3	RNA-Seq 60
+ENA	PRJNA764538	Progressive development of melanoma-induced cachexia differentially impacts organ systems in mice [NEO]	ena3	RNA-Seq 62
+ENA	PRJNA765613	Progressive development of melanoma-induced cachexia differentially impacts organ systems in mice [SOL]	ena3	RNA-Seq 62
+ENA	PRJNA766615	Progressive development of melanoma-induced cachexia differentially impacts organ systems in mice [WAT]	ena3	RNA-Seq 62
+ENA	PRJNA766617	Progressive development of melanoma-induced cachexia differentially impacts organ systems in mice [Tumor]	ena3	RNA-Seq 26
+ENA	PRJNA773957	Transcriptome-wide maps of subcutaneous adipose tissues and visceral adipose tissues in cancer-associated cachexia patients	ena3	RNA-Seq 6
+ENA	PRJNA779041	RNA seq of eWAT from tumor induced cachectic mice and normal mice	ena3	RNA-Seq 6
+ENA	PRJNA275442	Preclinical investigation of the novel histone deacetylase inhibitor AR-42 in the treatment of cancer-induced cachexia	ena3	RNA-Seq 12
+ENA	PRJNA876110	Tcf7l2 is a master regulator of muscle wasting in severe cancer cachexia	ena3	RNA-Seq 6
+ENA	PRJNA885622	Determinants of early-onset cachexia in transgenic mouse model of pancreatic cancer	ena3	RNA-Seq 16
+ENA	PRJNA887825	Progressive development of melanoma-induced cachexia differentially impacts organ systems in mice. [Lisinopril]	ena3	RNA-Seq 30
+ENA	PRJNA728468	Transcriptome-wide maps of subcutaneous adipose tissues in cancer-associated cachexia and noncachexia patients	ena3	RNA-Seq 22
+ENA	PRJNA942206	Integrative study of mitochondrial dysfunction in murine skeletal muscle during pancreatic cancer cachexia	ena3	RNA-Seq 8
+ENA	PRJNA945371	RNA Sequencing of TA Muscles from Various Mouse Models of Cachexia	ena3	RNA-Seq 18
+ENA	PRJNA1002339	Low-intensity exercise training improves systolic function of heart during metastatic melanoma-induced cachexia in mice	ena3	RNA-Seq 12
+ENA	PRJNA1092656	Hepatic Yap1 activates systemic catabolism and muscle loss during organ repair: evidence for a common mechanism with cancer cachexia	ena3	RNA-Seq 36
+ENA	PRJNA1101981	Gene expession profiles of p16high and p16low adipocyte progenitor cells of gonadal adipose tissue in the cancer cachexia mouse model	ena3	RNA-Seq 6
+ENA	PRJNA1104607	A microbiota-derived bile acid controls hepatic cholesterol levels in cachectic mice	ena3	RNA-Seq 22
+ENA	PRJDB45203	Uptake of beta-hydroxybutyrate mediated by GP73 in white adipose tissue drives cancer-associated cachexia (PRJCA061825)	ena3	RNA-Seq 16
+ENA	PRJNA919182	The Time-Course of Cancer Cachexia Onset Reveals Biphasic Transcriptional Disruptions in Female Skeletal Muscle Distinct from Males	ena3	RNA-Seq 40
+ENA	PRJNA1154283	Integrated Multi-Omics Analysis Reveals Epigenetic and Sex-Specific Alterations in Colorectal Cancer Cachexia	ena3	RNA-Seq 88
+ENA	PRJNA1206949	Oxaliplatin induces cancer-like cachexia through distinct transcriptional pathways in mouse muscle and adipose depots	ena3	RNA-Seq 32
+ENA	PRJNA1242793	Transcriptional profiling of liver in cancer cachexia	ena3	RNA-Seq 72
+ENA	PRJNA1284361	Hepatic Yap1 activates systemic catabolism and muscle loss during organ repair: evidence for a common mechanism with cancer cachexia [eWAT_RNAseq]	ena3	RNA-Seq 12
+ENA	PRJNA1302144	Transcriptomic analysis of hypothalamus in cancer cachexia and control mice	ena3	RNA-Seq 30
+ENA	PRJNA863303	Gene expression profile of inflammatory monocytes in cachectic blood cancer mice [bulk RNA-seq]	ena3	RNA-Seq 6
+ENA	PRJNA866130	GDF15 gene suppression by BET inhibition and gene signature based personalized chemotherapy to counteract cachexia [RNA-seq]	ena3	RNA-Seq 34
+ENA	PRJNA866131	GDF15 gene suppression by BET inhibition and gene signature based personalized chemotherapy to counteract cachexia [Quant-seq]	ena3	RNA-Seq 54
+ENA	PRJNA1027336	Muscle Inflammation is Regulated by NF-kB From Multiple Cells to Control Distinct States of Wasting in Cancer Cachexia	ena3	RNA-Seq 6
+ENA	PRJNA1027339	Leukemia inhibitory factor suppresses hepatic de novo lipogenesis and induces cachexia in mice	ena3	RNA-Seq 7
+ENA	PRJNA1031599	The impact of cancer cachexia on skeletal muscle gene expression in mice.	ena3	RNA-Seq 9
+ENA	PRJNA1055569	Optimization of a Mouse Model of Pancreatic Cancer to More Closely Simulate the Human Phenotypes of Metastasis and Cachexia	ena3	RNA-Seq 22
+ENA	PRJNA1063267	Effect of IL-6 knock out in cachectic C26 cells on gene expression	ena3	RNA-Seq 8
+ENA	PRJNA1072128	Molecular Subtypes of Human Skeletal Muscle in Cancer Cachexia	ena3	RNA-Seq 84
+ENA	PRJNA1130906	Selpercatinib mitigates cancer cachexia independent of anti-tumor activity	ena3	RNA-Seq 12
+ENA	PRJNA1131818	Impaired cAMP/CREB1 signaling drives mitochondrial dysfunction in skeletal muscle during cancer cachexia [RNA-seq]	ena3	RNA-Seq 19
+ENA	PRJNA1135087	A molecular pathway for cancer cachexia-induced muscle atrophy revealed at single nucleus resolution [Bulk_RNAseq]	ena3	RNA-Seq 31
+ENA	PRJNA1143531	Cancer-induced FOXP1 disrupts and reprograms skeletal muscle circadian transcription in cachexia [circadian RNA-seq]	ena3	RNA-Seq 48
+ENA	PRJNA1143530	Cancer-induced FOXP1 disrupts and reprograms skeletal muscle circadian transcription in cachexia [skeletal muscle overexpression of FoxP1 RNA-seq]	ena3	RNA-Seq 10
+ENA	PRJNA1148933	Methionine cycle dysregulation mediates REDD1 overexpression-induced muscle atrophy in cancer cachexia	ena3	RNA-Seq 6
+ENA	PRJNA1231033	Multi-omics profiling of cachexia-targeted tissues reveals a spatio-temporally coordinated response to cancer	ena3	RNA-Seq 80
+ENA	PRJNA1232662	FGF21 deficiency aggravates adipose tissue loss in thermoneutrality-associated cancer cachexia	ena3	RNA-Seq 12
+ENA	PRJNA1236392	Molecular Subtypes of Human Skeletal Muscle in Cancer Cachexia	ena3	RNA-Seq 17
+ENA	PRJNA1255232	The IRE1a/XBP1 axis mediates skeletal muscle wasting during pancreatic cancer cachexia	ena3	RNA-Seq 12
+ENA	PRJNA1309756	Pancreatic cancer cachexia promotes cardiac dysfunction through altered adrenergic signaling in the heart	ena3	RNA-Seq 36
+ENA	PRJNA1330413	Fiber-type vulnerability and proteostasis reprogramming in skeletal muscle during pancreatic cancer cachexia	ena3	RNA-Seq 2
+ENA	PRJNA1403526	Immunosuppressive CCR2+ cardiac macrophages mitigate myocardial injury in pancreatic cancer-associated cachexia	ena3	RNA-Seq 18
+ENA	PRJNA1412571	YAP disrupts bile acid homeostasis to drive cancer-associated cachexia [Crispant_RNAseq]	ena3	RNA-Seq 27
+ENA	PRJNA886080	GDF15 neutralization restores muscle function and physical performance in a mouse model of cancer cachexia	ena3	RNA-Seq 39
+ENA	PRJNA982000	Effect of Gemcitabine and nab-paclitaxel in pancreatic cancer cachexia	ena3	RNA-Seq 24
+ENA	PRJNA1046037	scRNAseq Data Analysis Code Muscle Inflammation is Regulated by NF-kB From Multiple Cells to Control Distinct States of Wasting in Cancer Cachexia	ena3	RNA-Seq 24
+ENA	PRJNA1079087	Characterizing the role of fibroadipogenic progenitor in experimental model of pancreatic cancer cachexia [RNASeq_KPC_KPCScr_and_miR-27a-KD]	ena3	RNA-Seq 8
+ENA	PRJNA1079086	Characterizing the role of fibroadipogenic progenitor in experimental model of pancreatic cancer cachexia [RNASeq_FAP_timeseries]	ena3	RNA-Seq 27
+ENA	PRJNA1079088	Characterizing the role of fibroadipogenic progenitor in experimental model of pancreatic cancer cachexia [RNASeq_FAP_KPCScr_and_miR-27a-KD]	ena3	RNA-Seq 12
+ENA	PRJNA1079078	Characterizing the role of fibroadipogenic progenitor in experimental model of pancreatic cancer cachexia [snRNASeq_whole_muscle]	ena3	RNA-Seq 4
+ENA	PRJNA1242787	RNA Seq of hearts upon hepatocyte-specific overexpression of REV-ERBa in cancer cachexia	ena3	RNA-Seq 29
+ENA	PRJNA1508756	Elucidating cancer cachexia-mediated aberrant cardiac wasting signaling in human iPSC-derived cardiac muscle	ena3	RNA-Seq 9
+ENA	PRJNA1268927	RNA-seq of adipose tissue from PTHrP-driven pancreatic cancer cachexia mouse models	ena3	RNA-Seq 12
+ENA	PRJNA1303573	Tumor-Secreted ADAMTSL4 Activates Latent TGFß1 to Drive Cancer Cachexia	ena3	RNA-Seq 32
+ENA	PRJNA1332618	JAK1/2 Inhibition Delays Cachexia and Improves Survival through Increased Food Intake	ena3	RNA-Seq 35
+ENA	PRJNA1423661	Growth of subcutaneous MC38 colorectal cancer triggers mild cachexia	ena3	RNA-Seq 8
+ENA	PRJNA1438730	Dietary supplementation with ursolic acid preserves skeletal muscle mass and strength in mouse models of cancer cachexia [RNA-seq]	ena3	RNA-Seq 12
+ENA	PRJNA1439885	Differential impact of cancer- and chemotherapy-induced cachexia: a comparative analysis in a pre-clinical model of colorectal cancer by biological sex	ena3	RNA-Seq 75
+ENA	PRJNA1462702	Sex-divergent skeletal muscle remodelling emerges early in cancer cachexia	ena3	RNA-Seq 16
+ENA	PRJNA1540752	Oral Lactobacillus reuteri ATG-F4 Alleviates Chemotherapy-Induced Cachexia by Restoring the Gut Microbiota-Butyrate Axis and Suppressing IL-6/JAK-STAT3 Signaling in Skeletal Muscle	ena3	RNA-Seq 19
+ENA	PRJNA1542642	Behavioral dysfunction but not wasting in cancer cachexia is driven by altered tryptophan metabolism [RNA-Seq]	ena3	RNA-Seq 57
+ENA	PRJNA1542652	Behavioral dysfunction but not wasting in cancer cachexia is driven by altered tryptophan metabolism [snRNA-Seq]	ena3	RNA-Seq 28
+ENA	PRJNA472765	A Transcriptomic Analysis of the Development of Skeletal Muscle Atrophy in Cancer-Cachexia in Tumor-Bearing Mice	ena3	RNA-Seq 39
+ENA	PRJNA1433423	Exercise Training Prior To and During Cancer in Mice Preserves Muscle Mass, Reduces Tumor Weight, and Suppresses Molecular Mediators of Cachexia	ena3	RNA-Seq 22
+ENA	PRJNA1416880	GDF15 impacts chronic kidney disease and associated cachexia through distinct mechanisms	ena3	RNA-Seq 29
+ENA	PRJNA1415129	Otopetrin 1 in white adipose predicts the progression of cancer cachexia and protects against weight loss	ena3	RNA-Seq 18
+ENA	PRJNA1415195	FGF21counteracts metabolic dysfunction in cancer-associated cachexia	ena3	RNA-Seq 19
+ENA	PRJNA732917	Next Generation Sequencing of mRNA of cachectic mice muscles in C26 model	ena3	RNA-Seq 6
+ENA	PRJNA863302	Gene expression profile of inflammatory monocytes in cachectic blood cancer mice (scRNA-Seq)	ena3	RNA-Seq 2
+ENA	PRJNA170916	Depletion of stromal cells expressing fibroblast activation protein-a from skeletal muscle and bone marrow results in cachexia and anemia	ena3	RNA-Seq 8
+ENA	PRJNA694454	Oncometabolite D-2-hydroxyglutarate-dependent metabolic reprogramming induces skeletal muscle atrophy during cancer cachexia	ena3	RNA-Seq 6
+ENA	PRJNA988064	Development of a peptide drug restoring AMPK and adipose tissue functionality in cancer cachexia	ena3	RNA-Seq 8
+ENA	PRJNA1141942	Sorafenib induces cachexia by impeding transcriptional signaling of the SET1/MLL complex on muscle-specific genes	ena3	RNA-Seq 6
+ENA	PRJNA1364166	Research on the Mechanism of Clearing Senescent Cells in Muscle Atrophy Caused by Cancer Cachexia via Ferroptosis	ena3	RNA-Seq 8
+ENA	PRJNA1145329	Dipyridamole, a compound that increases extracellular adenosine levels, as a preventive treatment for rheumatoid cachexia	ena3	RNA-Seq 8
+ENA	PRJNA628819	full-length sequence of Citrus cachexia viroid - CCaVd strain infected in grapevine variety Kyoho in Hangzhou area of China	ena3	RNA-Seq 2
+ENA	PRJNA1135088	A molecular pathway for cancer cachexia-induced muscle atrophy revealed at single nucleus resolution [scRNA]	ena3	RNA-Seq 2
+ENA	PRJNA722521	Pro-cachectic factors link experimental and human chronic kidney disease to skeletal muscle wasting programs	ena3	RNA-Seq 2
+ENA	PRJNA304384	Small RNAome profiling from human skeletal muscle: Novel miRNAs and their targets associated with cancer cachexia	ena4	ncRNA-Seq 43
+ENA	PRJNA1072130	Molecular Subtypes of Human Skeletal Muscle in Cancer Cachexia	ena4	ncRNA-Seq 84
+ENA	PRJNA1204180	Differential expression of microRNAs between health and cachectic naked mole rat	ena4	miRNA-Seq 24
+ENA	PRJNA607068	Skeletal muscle transcriptome profile in LLC mice model of cancer cachexia [miRNA-seq]	ena4	miRNA-Seq 9
+ENA	PRJNA999655	Cancer-cell-secreted miR-204-5p induces leptin signaling pathway in white adipose tissue to promote cancer-associated cachexia	ena4	miRNA-Seq 2
+ENA	PRJNA578294	Elucidation of molecular and functional networks linked to sarcopenia prevention by caloric restriction in rhesus monkeys	ena_sarcopeni	miRNA-Seq 13
+ENA	PRJNA1155707	Sarcopenia promotes tumorigenesis by disrupting Notch-SDC2-regulated biogenesis of muscle-derived extracellular vesicles	ena_sarcopeni	miRNA-Seq 4
+ArrayExpress	E-GEOD-18301	Transcriptional profiling of the rat adipose tissue response to TCDD	array	86
+ArrayExpress	E-GEOD-19083	Microarray analysis of mediastinal lymph node of pigs naturally affected by postweaning multisystemic wasting syndrome	array	52
+ArrayExpress	E-GEOD-61534	Deletion of TIPARP increases sensitivity to dioxin-induced hepatosteatosis and lethality	array	14
+ArrayExpress	E-GEOD-61039	Transcriptional Profiling of rat hypothalamic response to TCDD	array	34
+ArrayExpress	E-GEOD-18257	Transcriptional profiling of the rat hypothalamus response to TCDD	array	47
+ArrayExpress	E-GEOD-68827	Leukemia Inhibitory Factor in C26 Cancer Cachexia	array	26
+ArrayExpress	E-GEOD-34189	Neural invasion induces cachexia via astrocytic activation of neural route in pancreatic cancer	array	14
+ArrayExpress	E-GEOD-1557	Transcription profiling of rats with terminal heart failure and cachexia	array	2
+ArrayExpress	E-MTAB-12780	RNA-seq of gastrocnemius muscle of orthotopic lung cancer mice with cachexia and sham control.	array	2
+ArrayExpress	E-GEOD-20571	ADIPOSE TISSUE PATHWAYS INVOLVED IN WEIGHT LOSS OF CANCER CACHEXIA	array	57
+ArrayExpress	E-MTAB-12831	GDF15 antagonism limits severe heart failure and prevents cardiac cachexia in mice	array	2
+ArrayExpress	E-MTAB-12781	RNA-seq of vastus lateralis muscle biopsies of newly diagnosed treatment-naïve NSCLC patients with cachexia and age-matched and sex-matched healthy controls	array	2
+ArrayExpress	E-GEOD-51931	Pancreatic cancer-induced cachexia syndrome	array	38
+ArrayExpress	E-GEOD-24112	Genome-wide analysis of skeletal muscle gene expression in mice with C26 tumor-induced muscle wasting and cachexia	array	13
+ArrayExpress	E-GEOD-14758	Transcription profiling of pig mediastinal lymph nodes from piglets experimentally infected with porcine circovirus type 2 (PCV2)	array	26
+ArrayExpress	E-GEOD-68162	Expression data from MAP3K11/GDF15 axis is a critical driver of cancer cachexia	array	154
+ArrayExpress	E-GEOD-30918	Genome-wide transcriptional response of primary alveolar macrophages (PAMs) following infection with porcine circovirus type 2	array	14
+ArrayExpress	E-GEOD-14790	Expression data from blood samples of piglets experimentally infected with porcine circovirus type 2 (PCV2)	array	81
+ArrayExpress	E-MTAB-11771	Transcription profiling by array of cis-Apc+/Delta716/Smad4+/- mouse liver vs C57BL/6N mouse liver	array	10
+ArrayExpress	E-MEXP-2280	Transcription profiling of patients with four neurodegenerative disorders distinguishes tauopathies and identifies shared molecular pathways	array	33
+ArrayExpress	E-MTAB-11094	Water-soluble dietary fiber alleviates cancer-induced muscle wasting through changes in gut microenvironment in mice	array	14
+ArrayExpress	E-MTAB-7435	A comparative analysis of the transcriptome profiles of liver and muscle tissue in pigs divergent for feed efficiency	array	4
+ArrayExpress	E-MTAB-5974	RNA-seq of muscle in mice with Lewis lung carcinoma with or without access to physical activity	array	2
+ArrayExpress	E-GEOD-13513	Patterns of dioxin-altered mRNA expression in livers of dioxin-sensitive versus dioxin-resistant rats	array	137
+ArrayExpress	E-GEOD-28930	Glycogene expression in control and tumor-bearing mouse muscles	array	21
+ArrayExpress	E-GEOD-51648	Involvement of miRNAs in the Regulation of Muscle Wasting during Catabolic Conditions.	array	80
+ArrayExpress	E-GEOD-50982	Cavin-3 Dictates the Balance Between ERK and Akt Signaling	array	47
+ArrayExpress	E-MEXP-835	Transcription profiling of liver from Csbm/m/Xpa-/- knockout mice to investigate the effect of nucleotide excision repair pathway inactivation	array	18
+ArrayExpress	E-GEOD-63911	RNA-seq analysis reveals significant transcriptome changes in turbot (Scophthalmus maximus) suffering severe enteromyxosis	array	2
+ArrayExpress	E-GEOD-18832	mRNA profiling in rectus abdominis muscle from patients with upper GI cancer	array	44
+ArrayExpress	E-GEOD-67069	MRF4 negatively regulates adult skeletal muscle growth by repressing MEF2 activity	array	26
+ArrayExpress	E-GEOD-48363	Cancer-induced Muscle Wasting is IKKM-NM-2-dependent and NF-kappaB-independent	array	14
+ArrayExpress	E-MTAB-8457	Transcription profiling of mouse myotubes infected with PGCalpha	array	15
+ArrayExpress	E-GEOD-57188	Cancer anorexia: the role of serotonin in hypothalamic resistance of the neuropeptide Y system [A286_GEO_LLM]	array	46
+ArrayExpress	E-GEOD-57189	Cancer anorexia: the role of serotonin in hypothalamic resistance of the neuropeptide Y system [A358_GEO_hypocells]	array	42
+ArrayExpress	E-GEOD-34111	Gene expression in skeletal muscle of cancer patients before and after potentially curative surgery	array	62
+ArrayExpress	E-GEOD-10135	Cigarette Smoking Induces Overexpression of a Fat Depleting Gene AZGP1 in the Human Airway Epithelium	array	153
+ArrayExpress	E-MTAB-3732	A comprehensive human expression map	array	3
+ArrayExpress	E-GEOD-19838	Gene expression profiles of M. tuberculosis constitutively expressing the transcriptional regulator DosR (Rv3133c).	array	22
+ArrayExpress	E-GEOD-51931	Pancreatic cancer-induced cachexia syndrome	array2	38
+ArrayExpress	E-MTAB-11094	Water-soluble dietary fiber alleviates cancer-induced muscle wasting through changes in gut microenvironment in mice	array2	14
+ArrayExpress	E-GEOD-44080	Hypothalamic gene expression of appetite regulators in a cancer-cachectic mouse model [Dataset 1]	array2	10
+ArrayExpress	E-GEOD-44081	Hypothalamic gene expression of appetite regulators in a cancer-cachectic mouse model [Dataset 2]	array2	22
+ArrayExpress	E-MEXP-835	Transcription profiling of liver from Csbm/m/Xpa-/- knockout mice to investigate the effect of nucleotide excision repair pathway inactivation	array2	18
+ArrayExpress	E-GEOD-63911	RNA-seq analysis reveals significant transcriptome changes in turbot (Scophthalmus maximus) suffering severe enteromyxosis	array2	2
+ArrayExpress	E-GEOD-48363	Cancer-induced Muscle Wasting is IKKM-NM-2-dependent and NF-kappaB-independent	array2	14
+ArrayExpress	E-GEOD-19769	miRNA expression signatures for human stomach biopsy samples, H. pylori positive versus negative	array2	59
+ArrayExpress	E-MEXP-1503	Transcription profiling of liver from wild type or Ercc1 mutant mice	array2	14
+BioStudies	S-EPMC11269291	Exosomal miRNA 16-5p/29a-3p from pancreatic cancer induce adipose atrophy by inhibiting adipogenesis and promoting lipolysis.	bio	1
+BioStudies	S-EPMC10235869	Specific miRNAs are associated with human cancer cachexia in an organ-specific manner.	bio	1
+BioStudies	S-EPMC8141664	Cancer-derived exosome miRNAs induce skeletal muscle wasting by Bcl-2-mediated apoptosis in colon cancer cachexia.	bio	2
+BioStudies	S-EPMC12651830	Serum miRNA Signatures in Cancer Cachexia Depend on Systemic Inflammation.	bio	1
+BioStudies	S-EPMC5815207	Identification and characterization of microRNA in the lung tissue of pigs with different susceptibilities to PCV2 infection.	bio	6
+BioStudies	S-EPMC4391141	Changes in cellular microRNA expression induced by porcine circovirus type 2-encoded proteins.	bio	11
+BioStudies	S-EPMC5539204	Integration of miRNA and mRNA expression profiles reveals microRNA-regulated networks during muscle wasting in cardiac cachexia.	bio	1
+BioStudies	S-EPMC7113505	Identification of microRNAs in skeletal muscle associated with lung cancer cachexia.	bio	1
+BioStudies	S-EPMC6893612	PCV2 Regulates Cellular Inflammatory Responses through Dysregulating Cellular miRNA-mRNA Networks.	bio	1
+BioStudies	S-EPMC6515458	The Pathway to Cancer Cachexia: MicroRNA-Regulated Networks in Muscle Wasting Based on Integrative Meta-Analysis.	bio	1
+BioStudies	S-EPMC3970508	Microvesicles containing miRNAs promote muscle cell death in cancer cachexia via TLR7.	bio	2
+BioStudies	S-EPMC10235890	A novel orthotopic mouse model replicates human lung cancer cachexia.	bio	9
+BioStudies	S-EPMC12923045	The role of exosomal miRNA-125b derived from colon cancer-associated fibroblasts in skeletal muscle cachexia.	bio	3
+BioStudies	S-EPMC7272700	MicroRNA-mRNA Co-sequencing Identifies Transcriptional and Post-transcriptional Regulatory Networks Underlying Muscle Wasting in Cancer Cachexia.	bio	4
+BioStudies	S-EPMC8465700	miR-410-3P inhibits adipocyte differentiation by targeting IRS-1 in cancer-associated cachexia patients.	bio	3
+BioStudies	S-EPMC12500986	Adipose-tumor crosstalk in colorectal cancer: Identifying (Epi)genetic biomarkers for tumor progression and cachexia.	bio	2
+BioStudies	S-EPMC7113513	Uniform sarcolemmal dystrophin expression is required to prevent extracellular microRNA release and improve dystrophic pathology.	bio	3
+BioStudies	S-EPMC10995257	Plasma microRNA signature associated with skeletal muscle wasting in post-menopausal osteoporotic women.	bio	6
+BioStudies	S-EPMC13650993	Integrated miRNA-cytokine profiling reveals a molecular signature of cachexia in patients with chronic heart failure.	bio	1
+BioStudies	S-EPMC12499426	Pancreatic Cancer-Derived Extracellular Vesicles Enriched with miR-223-5p Promote Skeletal Muscle Wasting Associated with Cachexia.	bio	1
+BioStudies	S-EPMC10002489	Circular RNA- and microRNA-Mediated Post-Transcriptional Regulation of Preadipocyte Differentiation in Adipogenesis: From Expression Profiling to Signaling Pathway	bio	1
+BioStudies	S-EPMC7749570	Muscle memory: myonuclear accretion, maintenance, morphology, and miRNA levels with training and detraining in adult mice.	bio	2
+BioStudies	S-EPMC10428768	Circular RNA ANAPC7 Inhibits Tumor Growth and Muscle Wasting via PHLPP2-AKT-TGF-β Signaling Axis in Pancreatic Cancer.	bio	10
+BioStudies	S-EPMC4139209	Involvement of microRNAs in the regulation of muscle wasting during catabolic conditions.	bio	0
+BioStudies	S-EPMC5803610	miR-422a suppresses SMAD4 protein expression and promotes resistance to muscle loss.	bio	5
+BioStudies	S-EPMC4863928	Increased expression of H19/miR-675 is associated with a low fat-free mass index in patients with COPD.	bio	5
+BioStudies	S-EPMC8977950	MicroRNA regulatory networks associated with abnormal muscle repair in survivors of critical illness.	bio	8
+BioStudies	S-EPMC12304732	Circulating miR-144-3p as a Novel Independent Biomarker Associated With Low Muscle Strength Among Older Adults.	bio	1
+BioStudies	S-EPMC6463472	LncIRS1 controls muscle atrophy via sponging miR-15 family to activate IGF1-PI3K/AKT pathway.	bio	7
+BioStudies	S-EPMC8818645	Extracellular vesicles derived from tumour cells as a trigger of energy crisis in the skeletal muscle.	bio	1
+BioStudies	S-EPMC11536637	Biological functions and molecular mechanisms of exosome-derived circular RNAs and their clinical implications in digestive malignancies: the vintage in the bottle.	bio	1
+BioStudies	S-EPMC9745557	Atrophic skeletal muscle fibre-derived small extracellular vesicle miR-690 inhibits satellite cell differentiation during ageing.	bio	1
+BioStudies	S-EPMC5879973	miR-424-5p reduces ribosomal RNA and protein synthesis in muscle wasting.	bio	1
+BioStudies	S-EPMC2897727	The RNA editor gene ADAR1 is induced in myoblasts by inflammatory ligands and buffers stress response.	bio	0
+BioStudies	E-GEOD-51648	Involvement of miRNAs in the Regulation of Muscle Wasting during Catabolic Conditions.	bio	80
+BioStudies	S-EPMC12010049	ExermiR-129-3p Enhances Muscle Function by Improving Mitochondrial Activity Through PARP1 Inhibition.	bio	7
+BioStudies	S-EPMC6717253	HuR counteracts miR-330 to promote STAT3 translation during inflammation-induced muscle wasting.	bio	3
+BioStudies	S-EPMC12281772	Unraveling the complexities of diet induced obesity and glucolipid dysfunction in metabolic syndrome.	bio	1
+BioStudies	S-EPMC11806195	Circulating Extracellular Vesicles in Alcoholic Liver Disease Affect Skeletal Muscle Homeostasis and Differentiation.	bio	1
+BioStudies	S-EPMC7567143	A subset of microRNAs in the Dlk1-Dio3 cluster regulates age-associated muscle atrophy by targeting Atrogin-1.	bio	1
+BioStudies	S-EPMC8200436	Cholesterol metabolism is a potential therapeutic target in Duchenne muscular dystrophy.	bio	1
+BioStudies	S-EPMC10212697	Adult progenitor rejuvenation with embryonic factors.	bio	1
+BioStudies	S-EPMC11695463	Genetic Influence of the Brain on Muscle Structure: A Mendelian Randomization Study of Sarcopenia.	bio	2
+BioStudies	S-EPMC7886914	microRNA-33 maintains adaptive thermogenesis via enhanced sympathetic nerve activity.	bio	3
+BioStudies	S-EPMC7002776	MiR-502 is the first reported miRNA simultaneously targeting two components of the classical non-homologous end joining (C-NHEJ) in pancreatic cell lines.	bio	1
+BioStudies	S-EPMC5989759	A newly identified lncRNA MAR1 acts as a miR-487b sponge to promote skeletal muscle differentiation and regeneration.	bio	1
+BioStudies	E-MTAB-3732	A comprehensive human expression map	bio	3
+BioStudies	S-EPMC10455959	Tryptophan Modulation in Cancer-Associated Cachexia Mouse Models.	biob	1
+BioStudies	S-EPMC10235890	A novel orthotopic mouse model replicates human lung cancer cachexia.	biob	9
+BioStudies	S-EPMC12651830	Serum miRNA Signatures in Cancer Cachexia Depend on Systemic Inflammation.	biob	1
+BioStudies	S-EPMC7113505	Identification of microRNAs in skeletal muscle associated with lung cancer cachexia.	biob	1
+BioStudies	S-EPMC7272700	MicroRNA-mRNA Co-sequencing Identifies Transcriptional and Post-transcriptional Regulatory Networks Underlying Muscle Wasting in Cancer Cachexia.	biob	4
+BioStudies	S-EPMC5879957	Multiplatform plasma fingerprinting in cancer cachexia: a pilot observational and translational study.	biob	2
+BioStudies	S-EPMC10057111	Lipocalin-2 and neutrophil activation in pancreatic cancer cachexia.	biob	1
+BioStudies	S-EPMC4800302	Identification of neutrophil-derived proteases and angiotensin II as biomarkers of cancer cachexia.	biob	1
+BioStudies	S-EPMC4863827	MAP3K11/GDF15 axis is a critical driver of cancer cachexia.	biob	2
+BioStudies	S-EPMC7749558	High levels of modified ceramides are a defining feature of murine and human cancer cachexia.	biob	2
+BioStudies	S-EPMC7005483	Wnt7a Counteracts Cancer Cachexia.	biob	2
+BioStudies	S-EPMC8237231	Skeletal muscle-specific over-expression of the nuclear sirtuin SIRT6 blocks cancer-associated cachexia by regulating multiple targets.	biob	5
+BioStudies	S-EPMC10235869	Specific miRNAs are associated with human cancer cachexia in an organ-specific manner.	biob	1
+BioStudies	S-EPMC8465700	miR-410-3P inhibits adipocyte differentiation by targeting IRS-1 in cancer-associated cachexia patients.	biob	3
+BioStudies	S-EPMC8258996	Amiloride ameliorates muscle wasting in cancer cachexia through inhibiting tumor-derived exosome release.	biob	3
+BioStudies	S-EPMC3965507	Depletion of white adipose tissue in cancer cachexia syndrome is associated with inflammatory signaling and disrupted circadian regulation.	biob	8
+BioStudies	S-EPMC4018949	Quercetin supplementation attenuates the progression of cancer cachexia in ApcMin/+ mice.	biob	2
+BioStudies	S-EPMC7749557	Brain metabolites in cholinergic and glutamatergic pathways are altered by pancreatic cancer cachexia.	biob	2
+BioStudies	S-EPMC10449837	Cancer-cell-secreted miR-204-5p induces leptin signalling pathway in white adipose tissue to promote cancer-associated cachexia.	biob	4
+BioStudies	S-EPMC8997437	Apelin Resistance Contributes to Muscle Loss during Cancer Cachexia in Mice.	biob	1
+BioStudies	S-EPMC13470067	Circulating granulocyte colony-stimulating factor as a sex-unbiased global marker of lung and colorectal cancer cachexia pre-clinical models.	biob	2
+BioStudies	S-EPMC4586964	Rikkunshito Ameliorates Cancer Cachexia Partly through Elevation of Glucarate in Plasma.	biob	1
+BioStudies	S-EPMC9797184	Identification of circulating plasma ceramides as a potential sexually dimorphic biomarker of pancreatic cancer-induced cachexia.	biob	1
+BioStudies	S-EPMC12832575	Correlation of growth differentiation factor 15 level in esophageal cancer with cachectic indicators and postoperative infectious complication.	biob	2
+BioStudies	S-EPMC8718041	Biomarkers related to fatty acid oxidative capacity are predictive for continued weight loss in cachectic cancer patients.	biob	7
+BioStudies	S-EPMC11446694	Targeted nutritional intervention attenuates experimental lung cancer cachexia.	biob	1
+BioStudies	S-EPMC6818537	Cancer cachexia induces morphological and inflammatory changes in the intestinal mucosa.	biob	3
+BioStudies	S-EPMC8141664	Cancer-derived exosome miRNAs induce skeletal muscle wasting by Bcl-2-mediated apoptosis in colon cancer cachexia.	biob	2
+BioStudies	S-EPMC5332064	Development of ghrelin resistance in a cancer cachexia rat model using human gastric cancer-derived 85As2 cells and the palliative effects of the Kampo medicine rikkunshito on the model.	biob	2
+BioStudies	S-EPMC6515458	The Pathway to Cancer Cachexia: MicroRNA-Regulated Networks in Muscle Wasting Based on Integrative Meta-Analysis.	biob	1
+BioStudies	S-EPMC3970508	Microvesicles containing miRNAs promote muscle cell death in cancer cachexia via TLR7.	biob	2
+BioStudies	S-EPMC10002489	Circular RNA- and microRNA-Mediated Post-Transcriptional Regulation of Preadipocyte Differentiation in Adipogenesis: From Expression Profiling to Signaling Pathway	biob	1
+BioStudies	S-EPMC6104117	Growth of ovarian cancer xenografts causes loss of muscle and bone mass: a new model for the study of cancer cachexia.	biob	1
+BioStudies	S-EPMC10428768	Circular RNA ANAPC7 Inhibits Tumor Growth and Muscle Wasting via PHLPP2-AKT-TGF-β Signaling Axis in Pancreatic Cancer.	biob	10
+BioStudies	S-EPMC11059753	Peripheral-central network analysis of cancer cachexia status accompanied by the polarization of hypothalamic microglia with low expression of inhibitory immune checkpoint receptors.	biob	1
+BioStudies	S-EPMC6541227	The TLR7/8/9 Antagonist IMO-8503 Inhibits Cancer-Induced Cachexia.	biob	1
+BioStudies	S-EPMC12165795	Complement pathway activation mediates pancreatic cancer-induced muscle wasting and pathological remodeling.	biob	2
+BioStudies	S-EPMC7432578	Adipose depot gene expression and intelectin-1 in the metabolic response to cancer and cachexia.	biob	2
+BioStudies	S-EPMC9221243	Attenuation of Muscle Damage, Structural Abnormalities, and Physical Activity in Respiratory and Limb Muscles following Treatment with Rucaparib in Lung Cancer Cachexia Mice.	biob	1
+BioStudies	S-EPMC8517355	Association of circulating PLA2G7 levels with cancer cachexia and assessment of darapladib as a therapy.	biob	3
+BioStudies	S-EPMC12923045	The role of exosomal miRNA-125b derived from colon cancer-associated fibroblasts in skeletal muscle cachexia.	biob	3
+BioStudies	S-EPMC7765482	Identification of Potential Serum Protein Biomarkers and Pathways for Pancreatic Cancer Cachexia Using an Aptamer-Based Discovery Platform.	biob	1
+BioStudies	S-EPMC8236061	An integrative transcriptome study reveals Ddit4/Redd1 as a key regulator of cancer cachexia in rodent models.	biob	1
+BioStudies	S-EPMC6829241	A Diet Rich in Fish Oil and Leucine Ameliorates Hypercalcemia in Tumour-Induced Cachectic Mice.	biob	1
+BioStudies	S-EPMC12115146	Miraculin Can Contribute to a Reduction in Inflammatory Biomarkers and Cachexia in Malnourished Patients with Cancer and Taste Disorders.	biob	1
+BioStudies	S-EPMC7874039	Power Comparisons and Clinical Meaning of Outcome Measures in Assessing Treatment Effect in Cancer Cachexia: Secondary Analysis From a Randomized Pilot Multimodal Intervention Trial.	biob	0
+BioStudies	S-EPMC9397557	Sex specificity of pancreatic cancer cachexia phenotypes, mechanisms, and treatment in mice and humans: role of Activin.	biob	2
+BioStudies	S-EPMC7556312	Comparative plasma proteomics in muscle atrophy during cancer-cachexia and disuse: The search for atrokines.	biob	0
+BioStudies	S-EPMC6826436	Musclin, A Myokine Induced by Aerobic Exercise, Retards Muscle Atrophy During Cancer Cachexia in Mice.	biob	1
+BioStudies	S-EPMC6826420	Plasma Metabolomics Identifies Lipid and Amino Acid Markers of Weight Loss in Patients with Upper Gastrointestinal Cancer.	biob	1
+BioStudies	E-GEOD-19769	miRNA expression signatures for human stomach biopsy samples, H. pylori positive versus negative	biob	59
+BioStudies	S-EPMC10252041	Plasma Metabolomics Predicts Chemotherapy Response in Advanced Pancreatic Cancer.	biob	1
+BioStudies	S-EPMC8471351	Flaxseed Increases Animal Lifespan and Reduces Ovarian Cancer Severity by Toxically Augmenting One-Carbon Metabolism.	biob	1
+BioStudies	S-EPMC12898523	Plasma HMGB1 as a Potential Biomarker Reflecting the Clinical Outcome in Chronic Heart Failure Patients.	biob	1
+BioStudies	S-EPMC4452085	GC-MS Based Plasma Metabolomics for Identification of Candidate Biomarkers for Hepatocellular Carcinoma in Egyptian Cohort.	biob	5
+BioStudies	S-EPMC7749591	Dysregulation of epicardial adipose tissue in cachexia due to heart failure: the role of natriuretic peptides and cardiolipin.	biob	3
+BioStudies	S-EPMC8528809	Distinct composition and metabolic functions of human gut microbiota are associated with cachexia in lung cancer patients.	biob	1
+BioStudies	S-EPMC12813416	Distinct Metabolomic Alterations Are Associated With Physical Function, Weight Loss, and Muscle Mass in Men With Cancer.	biob	4
+BioStudies	S-EPMC13680358	Spatiotemporal metabolic networks in a preclinical model of pancreatic cancer and associated cachexia.	biob	4
+BioStudies	S-EPMC6205166	Leukemia inhibitory factor via the Toll-like receptor 5 signaling pathway involves aggravation of cachexia induced by human gastric cancer-derived 85As2 cells in rats.	biob	1
+BioStudies	E-GEOD-51648	Involvement of miRNAs in the Regulation of Muscle Wasting during Catabolic Conditions.	biob	80
+BioStudies	S-EPMC7762938	Methylarginine metabolites are associated with attenuated muscle protein synthesis in cancer-associated muscle wasting.	biob	0
+BioStudies	S-EPMC12633540	JAK1/2 Inhibition Delays Cachexia and Improves Survival through Increased Food Intake.	biob	1
+BioStudies	S-EPMC4139209	Involvement of microRNAs in the regulation of muscle wasting during catabolic conditions.	biob	0
+BioStudies	S-EPMC5659049	Circulating Activin A predicts survival in cancer patients.	biob	0
+BioStudies	S-EPMC11536637	Biological functions and molecular mechanisms of exosome-derived circular RNAs and their clinical implications in digestive malignancies: the vintage in the bottle.	biob	1
+BioStudies	S-EPMC9097221	A Case Report of Subcutaneously Injected Liposomal Cannabidiol Formulation Used as a Compassion Therapy for Pain Management in a Dog.	biob	1
+BioStudies	S-EPMC11743278	Retrospective evaluation of acid-base imbalances, clinicopathologic alterations, and prognostic factors in hospitalized calves with Eimeria-associated diarrhea.	biob	1
+BioStudies	S-EPMC4405487	Circulating carnosine dipeptidase 1 associates with weight loss and poor prognosis in gastrointestinal cancer.	biob	1
+BioStudies	S-EPMC12304732	Circulating miR-144-3p as a Novel Independent Biomarker Associated With Low Muscle Strength Among Older Adults.	biob	1
+BioStudies	S-EPMC6518263	Association between Interleukin-6 Levels and Perioperative Fatigue in Gastric Adenocarcinoma Patients.	biob	1
+BioStudies	S-EPMC12281772	Unraveling the complexities of diet induced obesity and glucolipid dysfunction in metabolic syndrome.	biob	1
+BioStudies	S-EPMC10658582	Safety of TCMCB07, a melanocortin-4 antagonist peptide, in dogs with naturally occurring cachexia.	biob	4
+BioStudies	S-EPMC8225634	Oral administration of bovine milk-derived extracellular vesicles induces senescence in the primary tumor but accelerates cancer metastasis.	biob	8
+BioStudies	S-EPMC7432594	The expression landscape of cachexia-inducing factors in human cancers.	biob	9
+BioStudies	S-EPMC6613190	Circulating interleukin-6 is associated with disease progression, but not cachexia in pancreatic cancer.	biob	1
+BioStudies	S-EPMC8940654	RANKL Blockade Reduces Cachexia and Bone Loss Induced by Non-Metastatic Ovarian Cancer in Mice.	biob	1
+BioStudies	S-EPMC5106372	Tumor-Induced IL-6 Reprograms Host Metabolism to Suppress Anti-tumor Immunity.	biob	2
+BioStudies	S-EPMC7463843	Trabectedin and Lurbinectedin Extend Survival of Mice Bearing C26 Colon Adenocarcinoma, without Affecting Tumor Growth or Cachexia.	biob	1
+BioStudies	S-EPMC6438345	Cachexia induced by cancer and chemotherapy yield distinct perturbations to energy metabolism.	biob	2
+BioStudies	S-EPMC7886914	microRNA-33 maintains adaptive thermogenesis via enhanced sympathetic nerve activity.	biob	3
+BioStudies	S-EPMC9682348	Multi-omics profiling reveals Chitinase-3-like protein 1 as a key mediator in the crosstalk between sarcopenia and liver cancer.	biob	1
+BioStudies	S-EPMC6338644	Metformin increases glucose uptake and acts renoprotectively by reducing SHIP2 activity.	biob	1
+BioStudies	S-EPMC8200427	Serum insulin-like growth factor binding protein 2 levels as biomarker for pancreatic ductal adenocarcinoma-associated malnutrition and muscle wasting.	biob	7
+BioStudies	S-EPMC4019835	Metabolomic profiling reveals severe skeletal muscle group-specific perturbations of metabolism in aged FBN rats.	biob	9
+BioStudies	S-EPMC6822430	LIM and cysteine-rich domains 1 (LMCD1) regulates skeletal muscle hypertrophy, calcium handling, and force.	biob	3
+BioStudies	S-EPMC8728309	DRAM1 increases the secretion of PKM2-enriched EVs from hepatocytes to promote macrophage activation and disease progression in ALD.	biob	2
+BioStudies	S-EPMC7002776	MiR-502 is the first reported miRNA simultaneously targeting two components of the classical non-homologous end joining (C-NHEJ) in pancreatic cell lines.	biob	1
+BioStudies	S-EPMC11154761	Glycative stress inhibits hypertrophy and impairs cell membrane integrity in overloaded mouse skeletal muscle.	biob	1
+BioStudies	S-EPMC3100901	ATP-binding cassette transporter expression in human placenta as a function of pregnancy condition.	biob	5
+BioStudies	S-EPMC10651822	Proteomic basis of mortality resilience mediated by FOXO3 longevity genotype.	biob	1
+BioStudies	S-EPMC3446986	Effects of psychological stress on innate immunity and metabolism in humans: a systematic analysis.	biob	13
+BioStudies	S-EPMC6582066	Data describing effects of perinatal exposure to bisphenol S on a peripubertal estrogen challenge in intact female CD-1 mice.	biob	1
+DataCite	10.5281/zenodo.18233709	DeHoLTZ(tau) v21: A Zero-Parameter Deterministic Derivation Database and Framework Built from a Single Lacunary Seed ∑ cos(π (√2)ⁿ τ) / 2ⁿ (1600+ DB posts)	dc	
+DataCite	10.5281/zenodo.23352136	DeHoLTZ(tau) v21: A Zero-Parameter Deterministic Derivation Database and Framework Built from a Single Lacunary Seed ∑ cos(π (√2)ⁿ τ) / 2ⁿ (1600+ DB posts)	dc	
+DataCite	10.5281/zenodo.24751540	細胞生死(五)慢性炎症與癌症(續):增殖調控、惡病質與治療展望 / Cells: To Be, or Not to Be —Life and Death of Cells (V): Proliferation Control, Cancer Cachexia and Therapeutic Outlook	dc	
+DataCite	10.5281/zenodo.24751539	細胞生死(五)慢性炎症與癌症(續):增殖調控、惡病質與治療展望 / Cells: To Be, or Not to Be —Life and Death of Cells (V): Proliferation Control, Cancer Cachexia and Therapeutic Outlook	dc	
+DataCite	10.7939/r3-vjmx-g214	Molecular and Machine Learning Based Characterization of Human Skeletal Muscle to Decipher Complex Biological Processes Governing Muscle Wasting in Surgical Patients with Cancer	dc	
+DataCite	10.7939/r3zc7s63n	Profiling and Identification of Post-Transcriptional Regulatory Molecules for Human Cancer Cachexia	dc	
+DataCite	10.5281/zenodo.24149291	Leveraging Resistance Training and MyoMirs: A Promising Strategy to Alleviate Cachexia-induced Muscle Atrophy in Breast Cancer Patients; A Narrative Review	dc	
+DataCite	10.5281/zenodo.24149290	Leveraging Resistance Training and MyoMirs: A Promising Strategy to Alleviate Cachexia-induced Muscle Atrophy in Breast Cancer Patients; A Narrative Review	dc	
+DataCite	10.17632/stsd9gdrzm.3	Borja Gonzalez et al, miR-26 in cachexia	dc	
+DataCite	10.17632/stsd9gdrzm	Borja Gonzalez et al, miR-26 in cachexia	dc	
+DataCite	10.5281/zenodo.21941613	DeHoLTZ tau v.20: seed ∑ cos(π(√2)ⁿτ) / 2 dS/tau >0 uniting mainstream physics. (DB with 1600+ posts) Entropi drives the universe not time(sec) No ad hocs or free parameters needed not a a ToE	dc	
+DataCite	10.5281/zenodo.22804628	Oncological Atlas of Lymphatic Manageability of Pathogenic Toxicity	dc	
+DataCite	10.5281/zenodo.22846539	Oncological Atlas of Lymphatic Manageability of Pathogenic Toxicity	dc	
+DataCite	10.5281/zenodo.22846394	Oncological Atlas of Lymphatic Manageability of Pathogenic Toxicity	dc	
+DataCite	10.5281/zenodo.22846329	Oncological Atlas of Lymphatic Manageability of Pathogenic Toxicity	dc	
+DataCite	10.5281/zenodo.22845675	Oncological Atlas of Lymphatic Manageability of Pathogenic Toxicity	dc	
+DataCite	10.5281/zenodo.22824983	Oncological Atlas of Lymphatic Manageability of Pathogenic Toxicity	dc	
+DataCite	10.5281/zenodo.22804629	Oncological Atlas of Lymphatic Manageability of Pathogenic Toxicity	dc	
+DataCite	10.5281/zenodo.20534827	HoLTZtau v19 Unifier of known sciences .Chained from seed , derived SI base units, constants like the fine-structure α, and cosmological parameters such as Ω_m, Ω_Λ, n_s, H₀, and σ₈ without free parameters or ad-hoc inputs	dc	
+DataCite	10.13025/30427	MicroRNA-Mediated Regulation of the Skeletal Muscle-Tumour Crosstalk in Cancer Cachexia	dc	
+DataCite	10.17632/sz4xmk2p8h.3	miR-26 cachexia	dc	
+DataCite	10.17632/sz4xmk2p8h	miR-26 cachexia	dc	
+DataCite	10.17632/stsd9gdrzm.2	Borja Gonzalez et al, miR-26 in cachexia	dc	
+DataCite	10.17632/stsd9gdrzm.1	Borja Gonzalez et al, miR-26 in cachexia	dc	
+DataCite	10.17632/sz4xmk2p8h.2	miR-26 cachexia	dc	
+DataCite	10.17632/sz4xmk2p8h.1	miR-26 cachexia	dc	
+DataCite	10.82308/45441	Metabolic regulation via a nuclear receptor/miRNA Pathway	dc	
+DataCite	10.82308/23415	The role of HuR in muscle development, function and muscle-related diseases	dc	
+DataCite	10.82308/25960	The HuR/YB1 Complex Stabilizes Pro-myogenic mRNAs by Interacting with a Consensus U-rich Motif in the 3’UTR	dc	
+DataCite	10.6084/m9.figshare.7257407.v1	Additional file 3: of Tumour-originated exosomal miR-155 triggers cancer-associated cachexia to promote tumour progression	dc	
+DataCite	10.6084/m9.figshare.7257407	Additional file 3: of Tumour-originated exosomal miR-155 triggers cancer-associated cachexia to promote tumour progression	dc	
+DataCite	10.6084/m9.figshare.16681378.v1	Additional file 2 of miR-410-3P inhibits adipocyte differentiation by targeting IRS-1 in cancer-associated cachexia patients	dc	
+DataCite	10.6084/m9.figshare.16681378	Additional file 2 of miR-410-3P inhibits adipocyte differentiation by targeting IRS-1 in cancer-associated cachexia patients	dc	
+DataCite	10.5281/zenodo.17500902	Factors Influencing Epigenetics in Cancer Prevention: Comprehensive Findings (2024–2025)	dc	
+DataCite	10.5281/zenodo.17500903	Factors Influencing Epigenetics in Cancer Prevention: Comprehensive Findings (2024–2025)	dc	
+DataCite	10.13025/29876	The role of myomiRs oxidation on muscle wasting in ageing and cancer cachexia	dc	
+DataCite	10.3929/ethz-b-000123216	Premorbid obesity, but not nutrition, prevents critical illness-induced muscle wasting and weakness	dc	
+DataCite	10.6084/m9.figshare.27442790.v1	Biological functions and molecular mechanisms of exosome-derived circular RNAs and their clinical implications in digestive malignancies: the vintage in the bottle	dc	
+DataCite	10.6084/m9.figshare.27442790	Biological functions and molecular mechanisms of exosome-derived circular RNAs and their clinical implications in digestive malignancies: the vintage in the bottle	dc	
+DataCite	10.60692/sh86r-gw822	MicroRNA-mRNA Co-sequencing Identifies Transcriptional and Post-transcriptional Regulatory Networks Underlying Muscle Wasting in Cancer Cachexia	dc	
+DataCite	10.60692/0g8zd-n7t83	MicroRNA-mRNA Co-sequencing Identifies Transcriptional and Post-transcriptional Regulatory Networks Underlying Muscle Wasting in Cancer Cachexia	dc	
+DataCite	10.60692/ksfey-3hb79	Impact of TNF-α Gene Polymorphisms on Pancreatic and Non-Small Cell Lung Cancer-Induced Cachexia in Adult Egyptian Patients: A Focus on Pathogenic Trajectories	dc	
+DataCite	10.60692/bjsr8-df715	Impact of TNF-α Gene Polymorphisms on Pancreatic and Non-Small Cell Lung Cancer-Induced Cachexia in Adult Egyptian Patients: A Focus on Pathogenic Trajectories	dc	
+DataCite	10.6084/m9.figshare.c.5634154.v1	miR-410-3P inhibits adipocyte differentiation by targeting IRS-1 in cancer-associated cachexia patients	dc	
+DataCite	10.6084/m9.figshare.c.5634154	miR-410-3P inhibits adipocyte differentiation by targeting IRS-1 in cancer-associated cachexia patients	dc	
+DataCite	10.6084/m9.figshare.13491239.v1	Characterization of viruses and viroids in <i>Vitis vinifera</i> ‘Kyoho’ in Hangzhou China by small RNA deep sequencing and molecular detection	dc	
+DataCite	10.6084/m9.figshare.13491239	Characterization of viruses and viroids in <i>Vitis vinifera</i> ‘Kyoho’ in Hangzhou China by small RNA deep sequencing and molecular detection	dc	
+DataCite	10.6084/m9.figshare.23694558.v1	Cancer-cell-secreted miR-204-5p induces leptin signaling pathway in white adipose tissue to promote cancer-associated cachexia	dc	
+DataCite	10.6084/m9.figshare.23694558	Cancer-cell-secreted miR-204-5p induces leptin signaling pathway in white adipose tissue to promote cancer-associated cachexia	dc	
+DataCite	10.20373/uniupo/openthesis/105734	Role of ghrelin peptides in skeletal muscle: implications for muscle wasting and cancer cachexia	more1	
+DataCite	10.5281/zenodo.25107132	An integrated multiscale transcriptomic atlas of skeletal muscle in sarcopenia and cancer cachexia	more1	
+DataCite	10.5281/zenodo.25107133	An integrated multiscale transcriptomic atlas of skeletal muscle in sarcopenia and cancer cachexia	more1	
+DataCite	10.7912/8680-dj41	Defining Adipose Tissue Microenvironment and Adipocyte-Specific Roles of STAT3 and NF-κB/RelA in Fat Wasting in Pancreatic Cancer Cachexia	more1	
+DataCite	10.17920/g9vx21	Targeting thermogenesis regulators in pancreatic cancer-associated cachexia	more1	
+DataCite	10.17920/g9sv67	Muscle Wasting of AIDS-Cachexia: Mechanisms	more1	
+DataCite	10.17920/g99x3f	Evaluation of ketogenic diet strategies for pancreatic cancer-associated cachexia	more1	
+DataCite	10.5281/zenodo.24843722	A concordant FOXO–4E-BP1 starvation programme and a fibroblast-tracking fibrillar-collagen module in cancer-associated human skeletal muscle: a three-cohort rank meta-analysis with replication in cachectic muscle subtypes	more1	
+DataCite	10.5281/zenodo.24843723	A concordant FOXO–4E-BP1 starvation programme and a fibroblast-tracking fibrillar-collagen module in cancer-associated human skeletal muscle: a three-cohort rank meta-analysis with replication in cachectic muscle subtypes	more1	
+DataCite	10.5281/zenodo.19208746	Integrated single-cell and single-nucleus RNA-sequencing of mouse and human skeletal muscle with cancer cachexia and associated tumours.	more1	
+DataCite	10.5281/zenodo.19208745	Integrated single-cell and single-nucleus RNA-sequencing of mouse and human skeletal muscle with cancer cachexia and associated tumours.	more1	
+DataCite	10.5281/zenodo.24711711	"PREreview of ""A Multiomic Analysis of Cachectic Mice Reveals Cancer Driven Suppression of Muscle Stem Cell Differentiation"""	more1	
+DataCite	10.5281/zenodo.24711712	"PREreview of ""A Multiomic Analysis of Cachectic Mice Reveals Cancer Driven Suppression of Muscle Stem Cell Differentiation"""	more1	
+DataCite	10.7488/era/8111	Staging the host: characterisation and risk stratification of patients with cachexia secondary to oesophagogastric cancer	more1	
+DataCite	10.7939/84090	CXCR2 promotes the pro-cachectic functions of PMN-MDSCs in cancer	more1	
+DataCite	10.7939/r3zc7s63n	Profiling and Identification of Post-Transcriptional Regulatory Molecules for Human Cancer Cachexia	more1	
+DataCite	10.7939/r3kd1r233	Cardiac structural and functional alterations in cancer cachexia	more1	
+DataCite	10.7939/r3-9c3h-zt13	Cancer-associated malnutrition, cachexia and sarcopenia: the skeleton in the hospital closet 40 years later	more1	
+DataCite	10.5281/zenodo.24485052	Exocrine Enzyme Repletion, Anabolic Ketogenic Attenuation of Proteolysis, and Myocellular Preservation in Pancreatic Adenocarcinoma Cachexia	more1	
+DataCite	10.5281/zenodo.24485051	Exocrine Enzyme Repletion, Anabolic Ketogenic Attenuation of Proteolysis, and Myocellular Preservation in Pancreatic Adenocarcinoma Cachexia	more1	
+DataCite	10.26187/deakin.35055469	Managing Cancer Cachexia - Patients’ Perspective About a Multidisciplinary Team Approach	more1	
+DataCite	10.7939/85949	The role of neutrophils in driving cancer- and chemotherapy-induced cachexia	more1	
+DataCite	10.5281/zenodo.24149290	Leveraging Resistance Training and MyoMirs: A Promising Strategy to Alleviate Cachexia-induced Muscle Atrophy in Breast Cancer Patients; A Narrative Review	more1	
+DataCite	10.5281/zenodo.24149291	Leveraging Resistance Training and MyoMirs: A Promising Strategy to Alleviate Cachexia-induced Muscle Atrophy in Breast Cancer Patients; A Narrative Review	more1	
+DataCite	10.5281/zenodo.24115625	GENEDIS 2026 – Paper 54 – Cancer and skeletal muscle: From cachexia to resistance training rehabilitation	more1	
+DataCite	10.5281/zenodo.24115624	GENEDIS 2026 – Paper 54 – Cancer and skeletal muscle: From cachexia to resistance training rehabilitation	more1	
+DataCite	10.83048/ztyk-7j57	IDENTIFYING THE MOLECULAR MECHANISMS OF EARLY CACHEXIA USING WHOLE TRANSCRIPTOME SEQUENCING IN MUSCLE AND FAT BIOPSIES FROM CANCER PATIENTS	more1	
+DataCite	10.5281/zenodo.24049886	"Registry analyses of cancer-cachexia and survivorship-phase drug trials (Analyses 1 and 3 of ""Mass is not function""): protocols, code, screening logs and outputs"	more1	
+DataCite	10.5281/zenodo.24050095	"Registry analyses of cancer-cachexia and survivorship-phase drug trials (Analyses 1 and 3 of ""Mass is not function""): protocols, code, screening logs and outputs"	more1	
+DataCite	10.17632/stsd9gdrzm.3	Borja Gonzalez et al, miR-26 in cachexia	more1	
+DataCite	10.17632/stsd9gdrzm	Borja Gonzalez et al, miR-26 in cachexia	more1	
+DataCite	10.5281/zenodo.23629113	EticaHub Labs computational protein-design dataset — Pancreatic Cancer Cachexia — run 213cce11-ed8b-43f4-899c-349e4ae6c926	more1	
+DataCite	10.5281/zenodo.23629112	EticaHub Labs computational protein-design dataset — Pancreatic Cancer Cachexia — run 213cce11-ed8b-43f4-899c-349e4ae6c926	more1	
+DataCite	10.6084/m9.figshare.34742103	Cancer-educated adipose macrophages drive cancer cachexia through peripheral and central effects of ANGPTL4	more1	
+DataCite	10.6084/m9.figshare.34742103.v1	Cancer-educated adipose macrophages drive cancer cachexia through peripheral and central effects of ANGPTL4	more1	
+DataCite	10.25405/ncl.34548090.v1	Multi-modal integrated intervention combining exercise, anti-inflammatory, and dietary advice (MMIEAD) for adults with kidney cachexia: protocol for a mixed-methods feasibility cluster randomised controlled trial and process evaluation	more1	
+DataCite	10.25405/ncl.34548090	Multi-modal integrated intervention combining exercise, anti-inflammatory, and dietary advice (MMIEAD) for adults with kidney cachexia: protocol for a mixed-methods feasibility cluster randomised controlled trial and process evaluation	more1	
+DataCite	10.25405/ncl.34245939	Influence of cachexia and sarcopenia on survival in pancreatic ductal adenocarcinoma: A systematic review	more1	
+DataCite	10.25405/ncl.34245939.v1	Influence of cachexia and sarcopenia on survival in pancreatic ductal adenocarcinoma: A systematic review	more1	
+DataCite	10.25405/ncl.34106451.v1	Heteroplasmic mutation in the anticodon-stem of mitochondrial tRNA(Val) causing MNGIE-like gastrointestinal dysmotility and cachexia	more1	
+DataCite	10.25405/ncl.34106451	Heteroplasmic mutation in the anticodon-stem of mitochondrial tRNA(Val) causing MNGIE-like gastrointestinal dysmotility and cachexia	more1	
+DataCite	10.22002/fc9am-nsg38	Image: Targeting Muscle-Specific E3 Ligases in Cancer Cachexia Through Structure-Based Virtual Screening of Small-Molecule Inhibitors	more1	
+DataCite	10.22002/v1njh-67936	Image: Targeting Muscle-Specific E3 Ligases in Cancer Cachexia Through Structure-Based Virtual Screening of Small-Molecule Inhibitors	more1	
+DataCite	10.17912/micropub.biology.002256	Targeting Muscle-Specific E3 Ligases in Cancer Cachexia Through Structure-Based Virtual Screening of Small-Molecule Inhibitors	more1	
+DataCite	10.17632/jnjv7k2cn6.1	Cancer-Educated Adipose Macrophages Drive Cancer Cachexia through Peripheral and Central Effects of ANGPTL4. Chen et al.	more1	
+DataCite	10.17632/jnjv7k2cn6	Cancer-Educated Adipose Macrophages Drive Cancer Cachexia through Peripheral and Central Effects of ANGPTL4. Chen et al.	more1	
+DataCite	10.15488/17295	Development of a peptide drug restoring AMPK and adipose tissue functionality in cancer cachexia	more1	
+DataCite	10.17169/refubium-52638	Effects of β-blocker stereoisomers S-oxprenolol and R-oxprenolol in a cancer cachexia rat model	more1	
+DataCite	10.5281/zenodo.14015010	NODES_INNDIANA_Z77_INNOVATIVE NUTRITIONAL STRATEGIES TO COUNTERACT CANCER CACHEXIA	more1	
+DataCite	10.5281/zenodo.14015011	NODES_INNDIANA_Z77_INNOVATIVE NUTRITIONAL STRATEGIES TO COUNTERACT CANCER CACHEXIA	more1	
+DataCite	10.5281/zenodo.22278479	Cancer Cachexia: Why Nutritional Support Alone Does Not Reverse It, and What That Means for Counselling	more1	
+DataCite	10.5281/zenodo.22278478	Cancer Cachexia: Why Nutritional Support Alone Does Not Reverse It, and What That Means for Counselling	more1	
+DataCite	10.5281/zenodo.21842170	Cachexia: A Comprehensive Review of Pathophysiology, Diagnostic Frameworks, and Multimodal Management Strategies in Chronic Disease	more1	
+DataCite	10.5281/zenodo.21842171	Cachexia: A Comprehensive Review of Pathophysiology, Diagnostic Frameworks, and Multimodal Management Strategies in Chronic Disease	more1	
+DataCite	10.5281/zenodo.21809995	Pathway-Level Convergence Despite Gene-Level Heterogeneity in Skeletal Muscle from Patients with Cancer Cachexia: Cross-Cohort Analysis Code and Derived Results	more1	
+DataCite	10.5281/zenodo.21809996	Pathway-Level Convergence Despite Gene-Level Heterogeneity in Skeletal Muscle from Patients with Cancer Cachexia: Cross-Cohort Analysis Code and Derived Results	more1	
+DataCite	10.5281/zenodo.19555914	RNA-seq figure pipeline for mitochondrial impairment in mouse cachexia	more1	
+DataCite	10.21256/zhaw-24208	Lenalidomide in cancer cachexia : a randomized trial of an anticancer drug applied for anti‐cachexia	more1	
+DataCite	10.21256/zhaw-21359	Natural ghrelin in advanced cancer patients with cachexia : a case series	more1	
+DataCite	10.5281/zenodo.21215122	IL6ko in C26 cancer cell clone 4 - effect on Cancer Associated Cachexia	more1	
+DataCite	10.5281/zenodo.21215123	IL6ko in C26 cancer cell clone 4 - effect on Cancer Associated Cachexia	more1	
+DataCite	10.5281/zenodo.22307044	Age as a Driver of Biological Sex-Specific Adaptations to C26-Induced Cancer Cachexia	more1	
+DataCite	10.5281/zenodo.22307045	Age as a Driver of Biological Sex-Specific Adaptations to C26-Induced Cancer Cachexia	more1	
+DataCite	10.13025/30427	MicroRNA-Mediated Regulation of the Skeletal Muscle-Tumour Crosstalk in Cancer Cachexia	more1	
+DataCite	10.5281/zenodo.20434550	Pancreatic Cancer Induces Parallel Myonuclear Programs Driving Discrete Muscle Identity Loss and Cachexia	more1	
+DataCite	10.5281/zenodo.20434551	Pancreatic Cancer Induces Parallel Myonuclear Programs Driving Discrete Muscle Identity Loss and Cachexia	more1	
+DataCite	10.26181/24282835.v1	Proteomic analysis of the small extracellular vesicles and soluble secretory proteins from cachexia inducing and non-inducing cancer cells	more1	
+DataCite	10.26181/24282835	Proteomic analysis of the small extracellular vesicles and soluble secretory proteins from cachexia inducing and non-inducing cancer cells	more1	
+DataCite	10.26181/16572971	Repurposing of antibiotic sulfisoxazole inhibits lipolysis in pre-clinical model of cancer-associated cachexia	more1	
+DataCite	10.26181/16572971.v1	Repurposing of antibiotic sulfisoxazole inhibits lipolysis in pre-clinical model of cancer-associated cachexia	more1	
+DataCite	10.26181/14707617	Biomarkers for cancer cachexia: A mini review	more1	
+DataCite	10.26181/14707617.v1	Biomarkers for cancer cachexia: A mini review	more1	
+DataCite	10.5281/zenodo.19555913	RNA-seq figure pipeline for mitochondrial impairment in mouse cachexia	more1	
+DataCite	10.5281/zenodo.19862244	RNA-seq figure pipeline for mitochondrial impairment in mouse cachexia	more1	
+DataCite	10.17632/sz4xmk2p8h.3	miR-26 cachexia	more1	
+DataCite	10.17632/sz4xmk2p8h	miR-26 cachexia	more1	
+DataCite	10.17632/stsd9gdrzm.2	Borja Gonzalez et al, miR-26 in cachexia	more1	
+DataCite	10.17632/stsd9gdrzm.1	Borja Gonzalez et al, miR-26 in cachexia	more1	
+DataCite	10.17632/sz4xmk2p8h.2	miR-26 cachexia	more1	
+DataCite	10.17632/sz4xmk2p8h.1	miR-26 cachexia	more1	
+DataCite	10.6084/m9.figshare.32034110.v1	PBK-Loaded secretory autophagosomes drive radiotherapy-induced systemic adipose depletion via MAPK/ERK-PRKA/PKA-LIPE/HSL signaling: a therapeutic target for esophageal cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.32034110.v2	PBK-Loaded secretory autophagosomes drive radiotherapy-induced systemic adipose depletion via MAPK/ERK-PRKA/PKA-LIPE/HSL signaling: a therapeutic target for esophageal cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.32034110	PBK-Loaded secretory autophagosomes drive radiotherapy-induced systemic adipose depletion via MAPK/ERK-PRKA/PKA-LIPE/HSL signaling: a therapeutic target for esophageal cancer cachexia	more1	
+DataCite	10.82308/19042	Identifying novel therapeutic strategies for Cachexia: Targeting AMPK and inducible nitric oxide synthase	more1	
+DataCite	10.82308/34280	Genome-wide and locus-specific approaches to characterize hepatic gene regulation in cancer cachexia	more1	
+DataCite	10.82308/49614	Inhibition of iNOS and eIF4A prevents cachexia‐mediated muscle wasting	more1	
+DataCite	10.82308/28126	Substrate contribution to endogenous glucose production, insulin resistance and protein metabolism in non-small cell lung cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.33098246.v1	<b>Gemcitabine plus nab-paclitaxel does not exacerbate cachexia in a murine model of pancreatic cancer cachexia</b>led Item	more1	
+DataCite	10.6084/m9.figshare.33098246	<b>Gemcitabine plus nab-paclitaxel does not exacerbate cachexia in a murine model of pancreatic cancer cachexia</b>led Item	more1	
+DataCite	10.6084/m9.figshare.32203977.v1	<i>Sex-divergent skeletal muscle remodelling emerges early in cancer cachexia - </i>Supplemental files	more1	
+DataCite	10.6084/m9.figshare.32203977.v2	<i>Sex-divergent skeletal muscle remodelling emerges early in cancer cachexia - </i>Supplemental files	more1	
+DataCite	10.6084/m9.figshare.32203977	<i>Sex-divergent skeletal muscle remodelling emerges early in cancer cachexia - </i>Supplemental files	more1	
+DataCite	10.7488/era/6042	Role of the systemic inflammatory response in the clinical and biological features of incurable cancer and cachexia	more1	
+DataCite	10.26190/unsworks/16319	The molecular basis of muscle wasting in cancer cachexia : from candidate molecular approaches to system biology analyses	more1	
+DataCite	10.5167/uzh-434773	Diagnostic Challenge in MR Neurography: A Cachectic Patient With Suspected Neuralgic Amyotrophy	more1	
+DataCite	10.20381/ruor-32044	Identifying Cancer Cachexia Factors Affecting Muscle Stem Cell Regeneration Capacity	more1	
+DataCite	10.82286/nv10-2e43	Mechanisms of muscle wasting in clinical cancer cachexia: new experimental approaches and models for testing anti-cachexia therapies	more1	
+DataCite	10.6084/m9.figshare.c.8501599.v1	Fos-induced osteosarcoma growth causes a cachexia-like phenotype in mice and correlates with high Fgf21 serum levels	more1	
+DataCite	10.6084/m9.figshare.c.8501599	Fos-induced osteosarcoma growth causes a cachexia-like phenotype in mice and correlates with high Fgf21 serum levels	more1	
+DataCite	10.25384/sage.12656526	Online_tables – Supplemental material for Resistance Training Impact on Mobility, Muscle Strength and Lean Mass in Pancreatic Cancer Cachexia: A Randomized Controlled Trial	more1	
+DataCite	10.17632/89ybpkgbwd.1	Plasma proteomics identifies an IL-6–associated SAA axis linked to muscle wasting in patients with cancer cachexia	more1	
+DataCite	10.17632/89ybpkgbwd	Plasma proteomics identifies an IL-6–associated SAA axis linked to muscle wasting in patients with cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.32129449.v1	Figures S1-4 and Table S1_Dietary supplementation with ursolic acid preserves skeletal muscle mass and strength in mouse models of cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.32129449	Figures S1-4 and Table S1_Dietary supplementation with ursolic acid preserves skeletal muscle mass and strength in mouse models of cancer cachexia	more1	
+DataCite	10.5167/uzh-209912	Kachexie – ein Cluster an Verlusten	more1	
+DataCite	10.5167/uzh-133661	Anorexia-cachexia syndrome in hepatoma tumour-bearing rats requires the area postrema but not vagal afferents and is paralleled by increased MIC-1/GDF15	more1	
+DataCite	10.6084/m9.figshare.31931304	Supplemental Files for Differential impact of cancer- and chemotherapy-induced cachexia: a comparative analysis in a pre-clinical model of colorectal cancer by biological sex	more1	
+DataCite	10.6084/m9.figshare.31931304.v1	Supplemental Files for Differential impact of cancer- and chemotherapy-induced cachexia: a comparative analysis in a pre-clinical model of colorectal cancer by biological sex	more1	
+DataCite	10.5167/uzh-223382	Lenalidomide in cancer cachexia: a randomized trial of an anticancer drug applied for anti-cachexia	more1	
+DataCite	10.5167/uzh-208504	Natural ghrelin in advanced cancer patients with cachexia, a case series	more1	
+DataCite	10.5167/uzh-182036	IMB0901 inhibits muscle atrophy induced by cancer cachexia through MSTN signaling pathway	more1	
+DataCite	10.5167/uzh-140876	Neuronal mechanisms involved in cancer anorexia-cachexia syndrome and evaluation of possible therapeutic approaches	more1	
+DataCite	10.5167/uzh-127826	The ghrelin receptor agonist HM01 mimics the neuronal effects of ghrelin in the arcuate nucleus and attenuates anorexia-cachexia syndrome in tumor-bearing rats	more1	
+DataCite	10.5167/uzh-197864	Brainstem prolactin-releasing peptide contributes to cancer anorexia-cachexia syndrome in rats	more1	
+DataCite	10.5167/uzh-192160	Brown fat does not cause cachexia in cancer patients: A large retrospective longitudinal FDG-PET/CT cohort study	more1	
+DataCite	10.5167/uzh-138007	Oral Treatment with the Ghrelin Receptor Agonist HM01 Attenuates Cachexia in Mice Bearing Colon-26 (C26) Tumors	more1	
+DataCite	10.17632/5hc73kwjns.1	Impaired adipose anabolism in pancreatic cancer cachexia is reversed by HuR inhibition	more1	
+DataCite	10.17632/5hc73kwjns	Impaired adipose anabolism in pancreatic cancer cachexia is reversed by HuR inhibition	more1	
+DataCite	10.5167/uzh-148154	Brainstem GLP-1 signalling contributes to cancer anorexia-cachexia syndrome in the rat	more1	
+DataCite	10.25345/c5td9nn97	MassIVE MSV000101267 - Liver metastases accelerate musculoskeletal deficits in LLC tumor hosts	more1	
+DataCite	10.6084/m9.figshare.c.8385773	Multi-modal integrated intervention combining exercise, anti-inflammatory, and dietary advice (MMIEAD) for adults with kidney cachexia: protocol for a mixed-methods feasibility cluster randomised controlled trial and process evaluation	more1	
+DataCite	10.6084/m9.figshare.c.8385773.v1	Multi-modal integrated intervention combining exercise, anti-inflammatory, and dietary advice (MMIEAD) for adults with kidney cachexia: protocol for a mixed-methods feasibility cluster randomised controlled trial and process evaluation	more1	
+DataCite	10.5281/zenodo.18842041	Unacylated Ghrelin Counteracts Mitochondrial Dysfunction and Neuromuscular Junction Disruption in Cancer Cachexia	more1	
+DataCite	10.5281/zenodo.19224464	Unacylated Ghrelin Counteracts Mitochondrial Dysfunction and Neuromuscular Junction Disruption in Cancer Cachexia	more1	
+DataCite	10.26068/mhhrpm/20251215-000	Molecular mechanisms underlying skeletal muscle wasting in cancer-induced cachexia	more1	
+DataCite	10.5281/zenodo.17114977	Skeletal muscle stem cells reprogramming potentiates cancer cachexia	more1	
+DataCite	10.5281/zenodo.17114978	Skeletal muscle stem cells reprogramming potentiates cancer cachexia	more1	
+DataCite	10.25417/uic.19608723.v1	Expression of genes in the skeletal muscle of individuals with cachexia/sarcopenia: A systematic review	more1	
+DataCite	10.25417/uic.19608723	Expression of genes in the skeletal muscle of individuals with cachexia/sarcopenia: A systematic review	more1	
+DataCite	10.6084/m9.figshare.4370258.v1	Additional file 1: Figure S1. of ActRII blockade protects mice from cancer cachexia and prolongs survival in the presence of anti-cancer treatments	more1	
+DataCite	10.6084/m9.figshare.4370258	Additional file 1: Figure S1. of ActRII blockade protects mice from cancer cachexia and prolongs survival in the presence of anti-cancer treatments	more1	
+DataCite	10.6084/m9.figshare.7581137.v1	Additional file 1: of Metabolic derangements of skeletal muscle from a murine model of glioma cachexia	more1	
+DataCite	10.6084/m9.figshare.7581137	Additional file 1: of Metabolic derangements of skeletal muscle from a murine model of glioma cachexia	more1	
+DataCite	10.6084/m9.figshare.7916018.v1	Additional file 2: of IMB0901 inhibits muscle atrophy induced by cancer cachexia through MSTN signaling pathway	more1	
+DataCite	10.6084/m9.figshare.7916018	Additional file 2: of IMB0901 inhibits muscle atrophy induced by cancer cachexia through MSTN signaling pathway	more1	
+DataCite	10.26181/19305455.v1	Tumor-derived MMPs regulate cachexia in a Drosophila cancer model.	more1	
+DataCite	10.26181/19305455.v2	Tumor-derived MMPs regulate cachexia in a Drosophila cancer model.	more1	
+DataCite	10.26181/19305455	Tumor-derived MMPs regulate cachexia in a Drosophila cancer model.	more1	
+DataCite	10.6084/m9.figshare.14157658.v1	Additional file 1 of Rheumatoid cachexia: the underappreciated role of myoblast, macrophage and fibroblast interplay in the skeletal muscle niche	more1	
+DataCite	10.6084/m9.figshare.14157658	Additional file 1 of Rheumatoid cachexia: the underappreciated role of myoblast, macrophage and fibroblast interplay in the skeletal muscle niche	more1	
+DataCite	10.6084/m9.figshare.14196871.v1	Additional file 1 of The long noncoding RNA MALAT1 modulates adipose loss in cancer-associated cachexia by suppressing adipogenesis through PPAR-γ	more1	
+DataCite	10.6084/m9.figshare.14196871	Additional file 1 of The long noncoding RNA MALAT1 modulates adipose loss in cancer-associated cachexia by suppressing adipogenesis through PPAR-γ	more1	
+DataCite	10.6084/m9.figshare.14920818.v1	Additional file 3 of Amiloride ameliorates muscle wasting in cancer cachexia through inhibiting tumor-derived exosome release	more1	
+DataCite	10.6084/m9.figshare.14920818	Additional file 3 of Amiloride ameliorates muscle wasting in cancer cachexia through inhibiting tumor-derived exosome release	more1	
+DataCite	10.6084/m9.figshare.17088109.v1	Additional file 1 of Downregulation of miR-29c promotes muscle wasting by modulating the activity of leukemia inhibitory factor in lung cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.17088109	Additional file 1 of Downregulation of miR-29c promotes muscle wasting by modulating the activity of leukemia inhibitory factor in lung cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.21443680.v1	Additional file 1 of Analysis of different adipose depot gene expression in cachectic patients with gastric cancer	more1	
+DataCite	10.6084/m9.figshare.21443680	Additional file 1 of Analysis of different adipose depot gene expression in cachectic patients with gastric cancer	more1	
+DataCite	10.6084/m9.figshare.21443683.v1	Additional file 2 of Analysis of different adipose depot gene expression in cachectic patients with gastric cancer	more1	
+DataCite	10.6084/m9.figshare.21443683	Additional file 2 of Analysis of different adipose depot gene expression in cachectic patients with gastric cancer	more1	
+DataCite	10.5281/zenodo.18842042	Unacylated Ghrelin Counteracts Mitochondrial Dysfunction and Neuromuscular Junction Disruption in Cancer Cachexia	more1	
+DataCite	10.6084/m9.figshare.22606975.v1	Additional file 1 of The effect of Mediterranean diet on nutritional status, muscle mass and strength, and inflammatory factors in patients with colorectal cancer-induced cachexia: study protocol for a randomized clinical trial	more1	
+DataCite	10.6084/m9.figshare.22606975	Additional file 1 of The effect of Mediterranean diet on nutritional status, muscle mass and strength, and inflammatory factors in patients with colorectal cancer-induced cachexia: study protocol for a randomized clinical trial	more1	
+DataCite	10.6084/m9.figshare.25853110.v1	Additional file 1 of Low expression of ELOVL6 may be involved in fat loss in white adipose tissue of cancer-associated cachexia	more1	
+DataCite	10.6084/m9.figshare.25853110	Additional file 1 of Low expression of ELOVL6 may be involved in fat loss in white adipose tissue of cancer-associated cachexia	more1	
+DataCite	10.6084/m9.figshare.26578019.v1	Additional file 1 of LCN2 secreted by tissue-infiltrating neutrophils induces the ferroptosis and wasting of adipose and muscle tissues in lung cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.26578019	Additional file 1 of LCN2 secreted by tissue-infiltrating neutrophils induces the ferroptosis and wasting of adipose and muscle tissues in lung cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.26578022.v1	Additional file 2 of LCN2 secreted by tissue-infiltrating neutrophils induces the ferroptosis and wasting of adipose and muscle tissues in lung cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.26578022	Additional file 2 of LCN2 secreted by tissue-infiltrating neutrophils induces the ferroptosis and wasting of adipose and muscle tissues in lung cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.26578025.v1	Additional file 3 of LCN2 secreted by tissue-infiltrating neutrophils induces the ferroptosis and wasting of adipose and muscle tissues in lung cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.26578025	Additional file 3 of LCN2 secreted by tissue-infiltrating neutrophils induces the ferroptosis and wasting of adipose and muscle tissues in lung cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.26578028.v1	Additional file 4 of LCN2 secreted by tissue-infiltrating neutrophils induces the ferroptosis and wasting of adipose and muscle tissues in lung cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.26578028	Additional file 4 of LCN2 secreted by tissue-infiltrating neutrophils induces the ferroptosis and wasting of adipose and muscle tissues in lung cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.26578031.v1	Additional file 5 of LCN2 secreted by tissue-infiltrating neutrophils induces the ferroptosis and wasting of adipose and muscle tissues in lung cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.26578031	Additional file 5 of LCN2 secreted by tissue-infiltrating neutrophils induces the ferroptosis and wasting of adipose and muscle tissues in lung cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.26578034.v1	Additional file 6 of LCN2 secreted by tissue-infiltrating neutrophils induces the ferroptosis and wasting of adipose and muscle tissues in lung cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.26578034	Additional file 6 of LCN2 secreted by tissue-infiltrating neutrophils induces the ferroptosis and wasting of adipose and muscle tissues in lung cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.26601751.v1	Additional file 1 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.26601751	Additional file 1 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.26994505.v1	Additional file 1 of Exosomes in the pathogenesis and treatment of cancer-related cachexia	more1	
+DataCite	10.6084/m9.figshare.26994505	Additional file 1 of Exosomes in the pathogenesis and treatment of cancer-related cachexia	more1	
+DataCite	10.6084/m9.figshare.26994508.v1	Additional file 2 of Exosomes in the pathogenesis and treatment of cancer-related cachexia	more1	
+DataCite	10.6084/m9.figshare.26994508	Additional file 2 of Exosomes in the pathogenesis and treatment of cancer-related cachexia	more1	
+DataCite	10.5281/zenodo.18630438	NODES_INNDIANA_Z122_Immuno-metabolic modulation in cancer cachexia: novel therapeutic strategies to fight an old enemy	more1	
+DataCite	10.5281/zenodo.18630439	NODES_INNDIANA_Z122_Immuno-metabolic modulation in cancer cachexia: novel therapeutic strategies to fight an old enemy	more1	
+DataCite	10.26180/14138441.v1	Identification and targeting of novel cellular mechanisms to ameliorate cancer associated cachexia	more1	
+DataCite	10.26180/14138441	Identification and targeting of novel cellular mechanisms to ameliorate cancer associated cachexia	more1	
+DataCite	10.17863/cam.63494	Depletion of stromal cells expressing fibroblast activation protein-α from skeletal muscle and bone marrow results in cachexia and anemia.	more1	
+DataCite	10.48804/fxhwmk	Lipid mediator abundance in skeletal muscle of BALB/C mouse with and without C26-induced cancer cachexia	more1	
+DataCite	10.5281/zenodo.18166639	BrittanyCounts/High-Fat-Diet-and-Obesity-Induce-Muscle-Wasting-in-Cancer-Cachexia: Supplemental Table 1_High Fat Diet and Obesity Induce Muscle Wasting in Cancer Cachexia	more1	
+DataCite	10.5281/zenodo.18166640	BrittanyCounts/High-Fat-Diet-and-Obesity-Induce-Muscle-Wasting-in-Cancer-Cachexia: Supplemental Table 1_High Fat Diet and Obesity Induce Muscle Wasting in Cancer Cachexia	more1	
+DataCite	10.6084/m9.figshare.c.8202359.v1	CXCL5 neutralization mitigates cancer cachexia by disrupting CAF-cancer cell crosstalk	more1	
+DataCite	10.6084/m9.figshare.c.8202359	CXCL5 neutralization mitigates cancer cachexia by disrupting CAF-cancer cell crosstalk	more1	
+DataCite	10.6084/m9.figshare.30881366	Additional file 8 of CXCL5 neutralization mitigates cancer cachexia by disrupting CAF-cancer cell crosstalk	more1	
+DataCite	10.6084/m9.figshare.30881372	Additional file 10 of CXCL5 neutralization mitigates cancer cachexia by disrupting CAF-cancer cell crosstalk	more1	
+DataCite	10.6084/m9.figshare.30881372.v1	Additional file 10 of CXCL5 neutralization mitigates cancer cachexia by disrupting CAF-cancer cell crosstalk	more1	
+DataCite	10.6084/m9.figshare.30881366.v1	Additional file 8 of CXCL5 neutralization mitigates cancer cachexia by disrupting CAF-cancer cell crosstalk	more1	
+DataCite	10.6084/m9.figshare.30881363.v1	Additional file 7 of CXCL5 neutralization mitigates cancer cachexia by disrupting CAF-cancer cell crosstalk	more1	
+DataCite	10.6084/m9.figshare.30881360.v1	Additional file 6 of CXCL5 neutralization mitigates cancer cachexia by disrupting CAF-cancer cell crosstalk	more1	
+DataCite	10.6084/m9.figshare.30881357	Additional file 5 of CXCL5 neutralization mitigates cancer cachexia by disrupting CAF-cancer cell crosstalk	more1	
+DataCite	10.6084/m9.figshare.30881354.v1	Additional file 4 of CXCL5 neutralization mitigates cancer cachexia by disrupting CAF-cancer cell crosstalk	more1	
+DataCite	10.6084/m9.figshare.30881354	Additional file 4 of CXCL5 neutralization mitigates cancer cachexia by disrupting CAF-cancer cell crosstalk	more1	
+DataCite	10.6084/m9.figshare.30881357.v1	Additional file 5 of CXCL5 neutralization mitigates cancer cachexia by disrupting CAF-cancer cell crosstalk	more1	
+DataCite	10.6084/m9.figshare.30881360	Additional file 6 of CXCL5 neutralization mitigates cancer cachexia by disrupting CAF-cancer cell crosstalk	more1	
+DataCite	10.6084/m9.figshare.30881363	Additional file 7 of CXCL5 neutralization mitigates cancer cachexia by disrupting CAF-cancer cell crosstalk	more1	
+DataCite	10.17169/refubium-50481	The small molecule ACM‐001 improves cardiac function in a rat model of severe cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.30071641.v4	<b>Comprehensive transcriptomic analysis identifies Lrg1 as a potential therapeutic target for preventing muscle atrophy in cancer cachexia</b><b> </b><b>Lee et al. Supplementary Data</b>	more1	
+DataCite	10.6084/m9.figshare.30071641	<b>Comprehensive transcriptomic analysis identifies Lrg1 as a potential therapeutic target for preventing muscle atrophy in cancer cachexia</b><b> </b><b>Lee et al. Supplementary Data</b>	more1	
+DataCite	10.6084/m9.figshare.30071641.v5	<b>Comprehensive transcriptomic analysis identifies Lrg1 as a potential therapeutic target for preventing muscle atrophy in cancer cachexia</b><b> </b><b>Lee et al. Supplementary Data</b>	more1	
+DataCite	10.6084/m9.figshare.30071641.v3	<b>Comprehensive transcriptomic analysis identifies Lrg1 as a potential therapeutic target for preventing muscle atrophy in cancer cachexia</b><b> </b><b>Lee et al. Supplementary Data</b>	more1	
+DataCite	10.26199/acu.8yvy5	Evaluating the role of exercise as a management strategy to counteract the burden of cancer cachexia	more1	
+DataCite	10.5281/zenodo.17602241	Skeletal muscle, cachexia and tuberculosis: a scoping review following the PRISMA-ScR framework	more1	
+DataCite	10.5281/zenodo.17602242	Skeletal muscle, cachexia and tuberculosis: a scoping review following the PRISMA-ScR framework	more1	
+DataCite	10.5281/zenodo.17580662	Skeletal muscle, cachexia and tuberculosis: a scoping review following the PRISMA-ScR framework	more1	
+DataCite	10.5281/zenodo.17580661	Skeletal muscle, cachexia and tuberculosis: a scoping review following the PRISMA-ScR framework	more1	
+DataCite	10.6084/m9.figshare.30251848.v1	<i>Integrated Muscle Multi-Omics in Cancer Cachexia</i> - Supplemental files	more1	
+DataCite	10.6084/m9.figshare.30251848.v2	<i>Integrated Muscle Multi-Omics in Cancer Cachexia</i> - Supplemental files	more1	
+DataCite	10.6084/m9.figshare.30251848	<i>Integrated Muscle Multi-Omics in Cancer Cachexia</i> - Supplemental files	more1	
+DataCite	10.6084/m9.figshare.c.7860761.v1	A role of arginase-1-expressing myeloid cells in cachexia	more1	
+DataCite	10.6084/m9.figshare.c.7860761	A role of arginase-1-expressing myeloid cells in cachexia	more1	
+DataCite	10.17632/smfbybvgfm.1	"Data for paper ""Separating food intake-dependent and -independent effects in cancer cachexia"""	more1	
+DataCite	10.17632/smfbybvgfm	"Data for paper ""Separating food intake-dependent and -independent effects in cancer cachexia"""	more1	
+DataCite	10.6084/m9.figshare.30071641.v2	<b>Comprehensive transcriptomic analysis identifies Lrg1 as a potential therapeutic target for preventing muscle atrophy in cancer cachexia</b><b> </b><b>Lee et al. Supplementary Data</b>	more1	
+DataCite	10.6084/m9.figshare.30444413.v1	Supplementary data for “<i>I</i>ncreased Expression of <i>Serca2b</i> in the Adipose Tissue of a Cancer Cachexia Model”	more1	
+DataCite	10.6084/m9.figshare.30444413	Supplementary data for “Increased Expression of <i>Serca2b</i> in the Adipose Tissue of a Cancer Cachexia Model”	more1	
+DataCite	10.6084/m9.figshare.30444413.v2	Supplementary data for “Increased Expression of <i>Serca2b</i> in the Adipose Tissue of a Cancer Cachexia Model”	more1	
+DataCite	10.17863/cam.114666	Brown adipose tissue is associated with reduced weight loss and risk of cancer cachexia: A retrospective cohort study.	more1	
+DataCite	10.13140/rg.2.2.22674.35520	Skeletal muscle microRNA's in human cancer cachexia and type 2 diabetes	more1	
+DataCite	10.5281/zenodo.17355928	The clinical effects of early administration of a modular formula containing glutamine trophic dosing in cachectic hospitalized patients	more1	
+DataCite	10.5281/zenodo.17355929	The clinical effects of early administration of a modular formula containing glutamine trophic dosing in cachectic hospitalized patients	more1	
+DataCite	10.82161/zgwx-k612	Artificial Intelligence of Things (AIoT)-Based Strengthening Ergometer Mitigates Cancer Cachexia Progression and Boosts Patient Physical Fitness	more1	
+DataCite	10.17605/osf.io/cdnfx	Exercise Effects on Myostatin Signaling in Cancer Cachexia: A Systematic Review	more1	
+DataCite	10.6084/m9.figshare.30071641.v1	<b>Comprehensive transcriptomic analysis identifies Lrg1 as a potential therapeutic target for preventing muscle atrophy in cancer cachexia</b><b> Lee et al. Supplementary Data</b>	more1	
+DataCite	10.13025/29876	The role of myomiRs oxidation on muscle wasting in ageing and cancer cachexia	more1	
+DataCite	10.13025/29173	MicroRNAs-mediated regulation of muscle wasting in cancer-associated cachexia	more1	
+DataCite	10.6084/m9.figshare.c.8008240	Qingxie Fuzheng granules attenuate cancer cachexia by restoring gut microbiota homeostasis and suppressing IL-6/NF-κB signaling in colorectal adenocarcinoma	more1	
+DataCite	10.6084/m9.figshare.c.8008240.v1	Qingxie Fuzheng granules attenuate cancer cachexia by restoring gut microbiota homeostasis and suppressing IL-6/NF-κB signaling in colorectal adenocarcinoma	more1	
+DataCite	10.17632/h9f3thxsjg.1	Hepatic signal transducer and activator of transcription-3 signalling drives early-stage pancreatic cancer cachexia via suppressed ketogenesis	more1	
+DataCite	10.17632/h9f3thxsjg	Hepatic signal transducer and activator of transcription-3 signalling drives early-stage pancreatic cancer cachexia via suppressed ketogenesis	more1	
+DataCite	10.34626/6tet-vt39	Sarcopenia vs. Cachexia: Explaining Skeletal Muscle Wasting on Aging, Breast Cancer or Chemotherapy in Preclinical Models	more1	
+DataCite	10.34626/00mr-tr57	Decoding the role and potential applications of microRNAs and inflammation in HPV-induced carcinogenesis and cancer cachexia	more1	
+DataCite	10.34626/fncw-kg64	Molecular Characterization Of Adipose Tissue In Cachexia	more1	
+DataCite	10.15151/esrf-es-2166883244	Analysis of the human tumor microenvironment features associated to cachexia in cancer patients	more1	
+DataCite	10.5281/zenodo.15826584	Cachexia as a Metastatic Enabling Condition: A Dynamical Systems Analysis of Tumor-Induced Systemic Dysfunction	more1	
+DataCite	10.5281/zenodo.15826585	Cachexia as a Metastatic Enabling Condition: A Dynamical Systems Analysis of Tumor-Induced Systemic Dysfunction	more1	
+DataCite	10.3929/ethz-b-000447387	Brown fat does not cause cachexia in cancer patients: A large retrospective longitudinal FDG-PET/CT cohort study	more1	
+DataCite	10.25820/etd.007136	Association between sex, cachexia status, and muscle wasting in pancreatic cancer	more1	
+DataCite	10.20381/ruor-31184	Investigating the CCAAT/Enhancer-Binding Protein Beta-Regulated Tumour-Derived Secretome in Cancer Cachexia	more1	
+DataCite	10.6084/m9.figshare.14883183.v1	Cancer cachexia skeletal muscle proteome of mice	more1	
+DataCite	10.6084/m9.figshare.24198753.v1	Supplementary Material for: The cancer cachexia index can be used to prognostically predict patients with gastric cancer undergoing gastrectomy	more1	
+DataCite	10.17632/w25cc5pv34	Integrative study of skeletal muscle mitochondrial dysfunction in a murine pancreatic cancer-induced cachexia model	more1	
+DataCite	10.17632/584h5mk8mp	Methionine cycle dysregulation mediates REDD1 overexpression-induced muscle atrophy in cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.25315276.v1	<b>Common mouse models of chronic kidney disease are not associated with cachexia</b>	more1	
+DataCite	10.57760/sciencedb.07466	Polysaccharide of Ganoderma lucidum ameliorates docetaxel and cisplatin induced cachectic myopathy in mice	more1	
+DataCite	10.5281/zenodo.15266279	Global Cancer Cachexia Market 2024 To 2033	more1	
+DataCite	10.5281/zenodo.15266278	Global Cancer Cachexia Market 2024 To 2033	more1	
+DataCite	10.6084/m9.figshare.c.7773926.v1	Association of cachexia with quality of life in patients with chronic kidney disease undergoing hemodialysis	more1	
+DataCite	10.6084/m9.figshare.c.7773926	Association of cachexia with quality of life in patients with chronic kidney disease undergoing hemodialysis	more1	
+DataCite	10.6084/m9.figshare.24715466.v1	Additional file 1 of A comprehensive multiomics approach reveals that high levels of sphingolipids in cardiac cachexia adipose tissue are associated with inflammatory and fibrotic changes	more1	
+DataCite	10.6084/m9.figshare.26648178.v1	Additional file 4 of A comprehensive multiomics approach reveals that high levels of sphingolipids in cardiac cachexia adipose tissue are associated with inflammatory and fibrotic changes	more1	
+DataCite	10.6084/m9.figshare.14920809.v1	Additional file 1 of Amiloride ameliorates muscle wasting in cancer cachexia through inhibiting tumor-derived exosome release	more1	
+DataCite	10.6084/m9.figshare.26648175.v1	Additional file 3 of A comprehensive multiomics approach reveals that high levels of sphingolipids in cardiac cachexia adipose tissue are associated with inflammatory and fibrotic changes	more1	
+DataCite	10.17632/bkvpmssbry	A Randomized Placebo Controlled Trial to Evaluate the Efficacy of Three Month Therapy of Ubidecarenone in Patients with Cisplatin Based Regimen Induced Cachexia	more1	
+DataCite	10.6084/m9.figshare.26601781.v1	Additional file 10 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.28683005	Supplementary Material for: Cachexia Index as a Prognostic Indicator in Patients with Unresectable Hepatocellular Carcinoma Receiving Atezolizumab and Bevacizumab Therapy	more1	
+DataCite	10.6084/m9.figshare.28683005.v1	Supplementary Material for: Cachexia Index as a Prognostic Indicator in Patients with Unresectable Hepatocellular Carcinoma Receiving Atezolizumab and Bevacizumab Therapy	more1	
+DataCite	10.48550/arxiv.2503.16556	Reliable Radiologic Skeletal Muscle Area Assessment -- A Biomarker for Cancer Cachexia Diagnosis	more1	
+DataCite	10.48550/arxiv.2503.06797	Multimodal AI-driven Biomarker for Early Detection of Cancer Cachexia	more1	
+DataCite	10.3929/ethz-b-000129648	Comprehensive proteome analysis of human skeletal muscle in cachexia and sarcopenia: A pilot study	more1	
+DataCite	10.3929/ethz-b-000191526	Anorexia-cachexia syndrome in hepatoma tumour-bearing rats requires the area postrema but not vagal afferents and is paralleled by increased MIC-1/GDF15	more1	
+DataCite	10.6084/m9.figshare.28322963.v1	Identification of a senescence-associated transcriptional program in skeletal muscle of cachectic pancreatic-tumor bearing mice_Supplemental Material	more1	
+DataCite	10.6084/m9.figshare.28322963	Identification of a senescence-associated transcriptional program in skeletal muscle of cachectic pancreatic-tumor bearing mice_Supplemental Material	more1	
+DataCite	10.6084/m9.figshare.28309736	Plain language summary of a clinical study: anamorelin for treatment of Japanese people with non-small cell lung cancer and cachexia	more1	
+DataCite	10.6084/m9.figshare.28309736.v1	Plain language summary of a clinical study: anamorelin for treatment of Japanese people with non-small cell lung cancer and cachexia	more1	
+DataCite	10.6084/m9.figshare.28309733.v1	Plain language summary of a clinical study: anamorelin for treatment of Japanese people with gastrointestinal cancer and cachexia	more1	
+DataCite	10.6084/m9.figshare.28309733	Plain language summary of a clinical study: anamorelin for treatment of Japanese people with gastrointestinal cancer and cachexia	more1	
+DataCite	10.25345/c5f47h61z	MassIVE MSV000096966 - Subsynaptic Rps6ka1 controls muscle fiber identity and ameliorates cancer cachexia	more1	
+DataCite	10.17605/osf.io/sy4j2	Efficacy and Safety of Pharmacotherapy in Cancer-Related Anorexia and Cachexia Symptoms: A Systematic Review and Network Meta-Analysis of Randomized Controlled Trials	more1	
+DataCite	10.17632/584h5mk8mp.1	Methionine cycle dysregulation mediates REDD1 overexpression-induced muscle atrophy in cancer cachexia	more1	
+DataCite	10.17169/refubium-45772	The atypical β‐blocker S‐oxprenolol reduces cachexia and improves survival in a rat cancer cachexia model	more1	
+DataCite	10.17169/refubium-45770	The erythropoietin‐derived peptide ARA 284 reduces tissue wasting and improves survival in a rat model of cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.c.3646364.v1	Modeling the energetic cost of cancer as a result of altered energy metabolism: implications for cachexia	more1	
+DataCite	10.6084/m9.figshare.c.3655361.v1	Health care professionalsâ experience, understanding and perception of need of advanced cancer patients with cachexia and their families: The benefits of a dedicated clinic	more1	
+DataCite	10.34675/l34791	Collaborative research and development with exclusive patent, know-how and process license and patent sublicense to make, have made, use, offer, sell, import and sublicense the compounds 'Ostarine,' GTx-838, GTx-832, GTx-836 and MK-773, which are tissue-selective small molecule ligands which are mediated by the androgen receptor (SARM), including bulk compound sales, and finished products containing the compound or follow-up compound for sale by prescription, over-the-counter or other methods, for all uses in humans, including the treatment, prevention and modulation of loss of muscle mass, muscle strength and function or bone mass and acute deconditioning, cancer cachexia, renal wasting, COPD and chronic cardiac disease wasting, and sarcopenia.	more1	
+DataCite	10.6084/m9.figshare.c.3613445_d1.v1	Additional file 1: Figure S1. of ActRII blockade protects mice from cancer cachexia and prolongs survival in the presence of anti-cancer treatments	more1	
+DataCite	10.6084/m9.figshare.c.3622370.v1	Is there a relation between pre-sarcopenia, sarcopenia, cachexia and osteoporosis in patients with ankylosing spondylitis?	more1	
+DataCite	10.6084/m9.figshare.c.3613445.v1	ActRII blockade protects mice from cancer cachexia and prolongs survival in the presence of anti-cancer treatments	more1	
+DataCite	10.6084/m9.figshare.c.3646364	Modeling the energetic cost of cancer as a result of altered energy metabolism: implications for cachexia	more1	
+DataCite	10.6084/m9.figshare.c.3655361	Health care professionalsâ experience, understanding and perception of need of advanced cancer patients with cachexia and their families: The benefits of a dedicated clinic	more1	
+DataCite	10.6084/m9.figshare.c.3613445_d1	Additional file 1: Figure S1. of ActRII blockade protects mice from cancer cachexia and prolongs survival in the presence of anti-cancer treatments	more1	
+DataCite	10.6084/m9.figshare.c.3613445	ActRII blockade protects mice from cancer cachexia and prolongs survival in the presence of anti-cancer treatments	more1	
+DataCite	10.6084/m9.figshare.c.3622370	Is there a relation between pre-sarcopenia, sarcopenia, cachexia and osteoporosis in patients with ankylosing spondylitis?	more1	
+DataCite	10.17632/bkvpmssbry.1	A Randomized Placebo Controlled Trial to Evaluate the Efficacy of Three Month Therapy of Ubidecarenone in Patients with Cisplatin Based Regimen Induced Cachexia	more1	
+DataCite	10.6084/m9.figshare.c.7540905	Molecular modeling and implications of Biochanin A on ghrelin and IGF-1/myostatin signaling in radiation triggered cachexia	more1	
+DataCite	10.6084/m9.figshare.c.7540905.v1	Molecular modeling and implications of Biochanin A on ghrelin and IGF-1/myostatin signaling in radiation triggered cachexia	more1	
+DataCite	10.7916/d8wq1kpq	Establishing a clinical phenotype for cachexia in end stage kidney disease – study protocol	more1	
+DataCite	10.6084/m9.figshare.c.7208659	Exosomes in the pathogenesis and treatment of cancer-related cachexia	more1	
+DataCite	10.6084/m9.figshare.c.7208659.v1	Exosomes in the pathogenesis and treatment of cancer-related cachexia	more1	
+DataCite	10.5281/zenodo.13620380	Rarest of the Rare: Pulmonary Tuberculosis with Mediastinal Emphysema and Cachexia: A Case Report	more1	
+DataCite	10.5281/zenodo.13620382	Rarest of the Rare: Pulmonary Tuberculosis with Mediastinal Emphysema and Cachexia: A Case Report	more1	
+DataCite	10.25384/sage.c.6810537.v1	The Effect of Mediterranean Diet on Body Composition, Inflammatory Factors, and Nutritional Status in Patients with Cachexia Induced by Colorectal Cancer: A Randomized Clinical Trial	more1	
+DataCite	10.25384/sage.c.6810537	The Effect of Mediterranean Diet on Body Composition, Inflammatory Factors, and Nutritional Status in Patients with Cachexia Induced by Colorectal Cancer: A Randomized Clinical Trial	more1	
+DataCite	10.25384/sage.c.5060775	Resistance Training Impact on Mobility, Muscle Strength and Lean Mass in Pancreatic Cancer Cachexia: A Randomized Controlled Trial	more1	
+DataCite	10.25384/sage.12656526.v1	Online_tables – Supplemental material for Resistance Training Impact on Mobility, Muscle Strength and Lean Mass in Pancreatic Cancer Cachexia: A Randomized Controlled Trial	more1	
+DataCite	10.25384/sage.c.5060775.v1	Resistance Training Impact on Mobility, Muscle Strength and Lean Mass in Pancreatic Cancer Cachexia: A Randomized Controlled Trial	more1	
+DataCite	10.25384/sage.c.7103449.v1	Prognostic Significance of the Cachexia Index in Patients with Non-Small-Cell Lung Cancer and Brain Metastases after Stereotactic Radiotherapy	more1	
+DataCite	10.25384/sage.c.7103449	Prognostic Significance of the Cachexia Index in Patients with Non-Small-Cell Lung Cancer and Brain Metastases after Stereotactic Radiotherapy	more1	
+DataCite	10.6084/m9.figshare.c.7089850.v1	Prognostic value of GLIM-defined malnutrition in combination with hand-grip strength or gait speed for the prediction of postoperative outcomes in gastric cancer patients with cachexia	more1	
+DataCite	10.6084/m9.figshare.c.7089850	Prognostic value of GLIM-defined malnutrition in combination with hand-grip strength or gait speed for the prediction of postoperative outcomes in gastric cancer patients with cachexia	more1	
+DataCite	10.6084/m9.figshare.c.6962021	A comprehensive multiomics approach reveals that high levels of sphingolipids in cardiac cachexia adipose tissue are associated with inflammatory and fibrotic changes	more1	
+DataCite	10.6084/m9.figshare.c.6962021.v1	A comprehensive multiomics approach reveals that high levels of sphingolipids in cardiac cachexia adipose tissue are associated with inflammatory and fibrotic changes	more1	
+DataCite	10.6084/m9.figshare.26648178	Additional file 4 of A comprehensive multiomics approach reveals that high levels of sphingolipids in cardiac cachexia adipose tissue are associated with inflammatory and fibrotic changes	more1	
+DataCite	10.6084/m9.figshare.24715466	Additional file 1 of A comprehensive multiomics approach reveals that high levels of sphingolipids in cardiac cachexia adipose tissue are associated with inflammatory and fibrotic changes	more1	
+DataCite	10.6084/m9.figshare.24715525	Additional file 2 of A comprehensive multiomics approach reveals that high levels of sphingolipids in cardiac cachexia adipose tissue are associated with inflammatory and fibrotic changes	more1	
+DataCite	10.6084/m9.figshare.26648175	Additional file 3 of A comprehensive multiomics approach reveals that high levels of sphingolipids in cardiac cachexia adipose tissue are associated with inflammatory and fibrotic changes	more1	
+DataCite	10.6084/m9.figshare.24715525.v1	Additional file 2 of A comprehensive multiomics approach reveals that high levels of sphingolipids in cardiac cachexia adipose tissue are associated with inflammatory and fibrotic changes	more1	
+DataCite	10.6084/m9.figshare.26601769.v1	Additional file 6 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.26601781	Additional file 10 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.26601763.v1	Additional file 4 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.26601775	Additional file 8 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.26601778	Additional file 9 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.26601766.v1	Additional file 5 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.26601778.v1	Additional file 9 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.26601757	Additional file 2 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.26601772	Additional file 7 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.26601760.v1	Additional file 3 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.26601763	Additional file 4 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.26601766	Additional file 5 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.26601775.v1	Additional file 8 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.26601757.v1	Additional file 2 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.26601760	Additional file 3 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.26601772.v1	Additional file 7 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.26601769	Additional file 6 of The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.c.6726575.v1	The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.c.6726575	The time-course of cancer cachexia onset reveals biphasic transcriptional disruptions in female skeletal muscle distinct from males	more1	
+DataCite	10.6084/m9.figshare.c.6591565.v1	LCN2 secreted by tissue-infiltrating neutrophils induces the ferroptosis and wasting of adipose and muscle tissues in lung cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.c.6591565	LCN2 secreted by tissue-infiltrating neutrophils induces the ferroptosis and wasting of adipose and muscle tissues in lung cancer cachexia	more1	
+DataCite	10.18725/oparu-3554	Heat shock protein 72 expression in skeletal muscle samples from cachectic- and non-cachectic-pancreatic cancer patients	more1	
+DataCite	10.26181/60bf1f62a8c66	Biomarkers for cancer cachexia: A mini review	more1	
+DataCite	10.26181/6135a25d34f94	Repurposing of antibiotic sulfisoxazole inhibits lipolysis in pre-clinical model of cancer-associated cachexia	more1	
+DataCite	10.60692/sh86r-gw822	MicroRNA-mRNA Co-sequencing Identifies Transcriptional and Post-transcriptional Regulatory Networks Underlying Muscle Wasting in Cancer Cachexia	more1	
+DataCite	10.60692/0g8zd-n7t83	MicroRNA-mRNA Co-sequencing Identifies Transcriptional and Post-transcriptional Regulatory Networks Underlying Muscle Wasting in Cancer Cachexia	more1	
+DataCite	10.60692/7wxhb-r6v70	IUPHAR ECR review: Cancer-Related Anorexia-Cachexia in Cancer Patients: Pathophysiology and Treatment	more1	
+DataCite	10.60692/wfksr-5dj34	IUPHAR ECR review: Cancer-Related Anorexia-Cachexia in Cancer Patients: Pathophysiology and Treatment	more1	
+DataCite	10.60692/ksfey-3hb79	Impact of TNF-α Gene Polymorphisms on Pancreatic and Non-Small Cell Lung Cancer-Induced Cachexia in Adult Egyptian Patients: A Focus on Pathogenic Trajectories	more1	
+DataCite	10.60692/bjsr8-df715	Impact of TNF-α Gene Polymorphisms on Pancreatic and Non-Small Cell Lung Cancer-Induced Cachexia in Adult Egyptian Patients: A Focus on Pathogenic Trajectories	more1	
+DataCite	10.60692/b15ef-5g932	Supportive Care in Cancer Cachexia: Meeting the Unmet Need	more1	
+DataCite	10.60692/acbyd-skz97	Supportive Care in Cancer Cachexia: Meeting the Unmet Need	more1	
+DataCite	10.25968/opus-3088	Multiplatform Urinary Metabolomics Profiling to Discriminate Cachectic from Non-Cachectic Colorectal Cancer Patients: Pilot Results from the ColoCare Study	more1	
+DataCite	10.6084/m9.figshare.c.7240984	Low expression of ELOVL6 may be involved in fat loss in white adipose tissue of cancer-associated cachexia	more1	
+DataCite	10.6084/m9.figshare.c.7240984.v1	Low expression of ELOVL6 may be involved in fat loss in white adipose tissue of cancer-associated cachexia	more1	
+DataCite	10.17632/w25cc5pv34.1	Integrative study of skeletal muscle mitochondrial dysfunction in a murine pancreatic cancer-induced cachexia model	more1	
+DataCite	10.6084/m9.figshare.25803205.v1	<b>Poor Performance Status Contributes to Anamorelin Discontinuation in Patients with Cancer Cachexia: Impact of Combination of Anamorelin and Rehabilitation on Functional and Nutritional Outcomes</b>.xlsx	more1	
+DataCite	10.6084/m9.figshare.25803205	<b>Poor Performance Status Contributes to Anamorelin Discontinuation in Patients with Cancer Cachexia: Impact of Combination of Anamorelin and Rehabilitation on Functional and Nutritional Outcomes</b>.xlsx	more1	
+DataCite	10.6084/m9.figshare.c.7206825	Peripheral-central network analysis of cancer cachexia status accompanied by the polarization of hypothalamic microglia with low expression of inhibitory immune checkpoint receptors	more1	
+DataCite	10.6084/m9.figshare.c.7206825.v1	Peripheral-central network analysis of cancer cachexia status accompanied by the polarization of hypothalamic microglia with low expression of inhibitory immune checkpoint receptors	more1	
+DataCite	10.6084/m9.figshare.c.7163823	Optimization of a mouse model of pancreatic cancer to simulate the human phenotypes of metastasis and cachexia	more1	
+DataCite	10.6084/m9.figshare.c.7163823.v1	Optimization of a mouse model of pancreatic cancer to simulate the human phenotypes of metastasis and cachexia	more1	
+DataCite	10.6084/m9.figshare.c.6580487.v1	Astragalus polysaccharide prevents heart failure-induced cachexia by alleviating excessive adipose expenditure in white and brown adipose tissue	more1	
+DataCite	10.6084/m9.figshare.c.6580487	Astragalus polysaccharide prevents heart failure-induced cachexia by alleviating excessive adipose expenditure in white and brown adipose tissue	more1	
+DataCite	10.6084/m9.figshare.c.6275824.v1	Analysis of different adipose depot gene expression in cachectic patients with gastric cancer	more1	
+DataCite	10.6084/m9.figshare.c.6275824	Analysis of different adipose depot gene expression in cachectic patients with gastric cancer	more1	
+DataCite	10.6084/m9.figshare.c.5726251.v1	Downregulation of miR-29c promotes muscle wasting by modulating the activity of leukemia inhibitory factor in lung cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.c.5726251	Downregulation of miR-29c promotes muscle wasting by modulating the activity of leukemia inhibitory factor in lung cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.c.5634154.v1	miR-410-3P inhibits adipocyte differentiation by targeting IRS-1 in cancer-associated cachexia patients	more1	
+DataCite	10.6084/m9.figshare.c.5634154	miR-410-3P inhibits adipocyte differentiation by targeting IRS-1 in cancer-associated cachexia patients	more1	
+DataCite	10.6084/m9.figshare.c.5500188.v1	Amiloride ameliorates muscle wasting in cancer cachexia through inhibiting tumor-derived exosome release	more1	
+DataCite	10.6084/m9.figshare.c.5500188	Amiloride ameliorates muscle wasting in cancer cachexia through inhibiting tumor-derived exosome release	more1	
+DataCite	10.6084/m9.figshare.c.5334700	The long noncoding RNA MALAT1 modulates adipose loss in cancer-associated cachexia by suppressing adipogenesis through PPAR-γ	more1	
+DataCite	10.6084/m9.figshare.c.5334700.v1	The long noncoding RNA MALAT1 modulates adipose loss in cancer-associated cachexia by suppressing adipogenesis through PPAR-γ	more1	
+DataCite	10.6084/m9.figshare.c.4819284.v1	Ginsenoside Rb1 can ameliorate the key inflammatory cytokines TNF-α and IL-6 in a cancer cachexia mouse model	more1	
+DataCite	10.6084/m9.figshare.c.4819284	Ginsenoside Rb1 can ameliorate the key inflammatory cytokines TNF-α and IL-6 in a cancer cachexia mouse model	more1	
+DataCite	10.6084/m9.figshare.c.4452353.v1	IMB0901 inhibits muscle atrophy induced by cancer cachexia through MSTN signaling pathway	more1	
+DataCite	10.6084/m9.figshare.c.4452353	IMB0901 inhibits muscle atrophy induced by cancer cachexia through MSTN signaling pathway	more1	
+DataCite	10.6084/m9.figshare.c.4364891.v1	Metabolic derangements of skeletal muscle from a murine model of glioma cachexia	more1	
+DataCite	10.6084/m9.figshare.c.4364891	Metabolic derangements of skeletal muscle from a murine model of glioma cachexia	more1	
+DataCite	10.6084/m9.figshare.c.4280147.v1	Tumour-originated exosomal miR-155 triggers cancer-associated cachexia to promote tumour progression	more1	
+DataCite	10.6084/m9.figshare.c.4280147	Tumour-originated exosomal miR-155 triggers cancer-associated cachexia to promote tumour progression	more1	
+DataCite	10.6084/m9.figshare.25315276	<b>Common mouse models of chronic kidney disease are not associated with cachexia</b>	more1	
+DataCite	10.6084/m9.figshare.7257389.v1	Additional file 2: of Tumour-originated exosomal miR-155 triggers cancer-associated cachexia to promote tumour progression	more1	
+DataCite	10.6084/m9.figshare.7257389	Additional file 2: of Tumour-originated exosomal miR-155 triggers cancer-associated cachexia to promote tumour progression	more1	
+DataCite	10.6084/m9.figshare.14920812	Additional file 2 of Amiloride ameliorates muscle wasting in cancer cachexia through inhibiting tumor-derived exosome release	more1	
+DataCite	10.6084/m9.figshare.14920812.v1	Additional file 2 of Amiloride ameliorates muscle wasting in cancer cachexia through inhibiting tumor-derived exosome release	more1	
+DataCite	10.6084/m9.figshare.14920809	Additional file 1 of Amiloride ameliorates muscle wasting in cancer cachexia through inhibiting tumor-derived exosome release	more1	
+DataCite	10.6084/m9.figshare.7565018	RETRACTED ARTICLE: Breast cancer-released exosomes trigger cancer-associated cachexia to promote tumor progression	more1	
+DataCite	10.6084/m9.figshare.7565018.v1	Breast cancer-released exosomes trigger cancer-associated cachexia to promote tumor progression	more1	
+DataCite	10.6084/m9.figshare.7565018.v2	RETRACTED ARTICLE: Breast cancer-released exosomes trigger cancer-associated cachexia to promote tumor progression	more1	
+DataCite	10.6084/m9.figshare.22605362	Additional file 1 of Astragalus polysaccharide prevents heart failure-induced cachexia by alleviating excessive adipose expenditure in white and brown adipose tissue	more1	
+DataCite	10.6084/m9.figshare.22605362.v1	Additional file 1 of Astragalus polysaccharide prevents heart failure-induced cachexia by alleviating excessive adipose expenditure in white and brown adipose tissue	more1	
+DataCite	10.6084/m9.figshare.22605365	Additional file 2 of Astragalus polysaccharide prevents heart failure-induced cachexia by alleviating excessive adipose expenditure in white and brown adipose tissue	more1	
+DataCite	10.6084/m9.figshare.22605365.v1	Additional file 2 of Astragalus polysaccharide prevents heart failure-induced cachexia by alleviating excessive adipose expenditure in white and brown adipose tissue	more1	
+DataCite	10.6084/m9.figshare.7916024	Additional file 3: of IMB0901 inhibits muscle atrophy induced by cancer cachexia through MSTN signaling pathway	more1	
+DataCite	10.6084/m9.figshare.7916009.v1	Additional file 1: of IMB0901 inhibits muscle atrophy induced by cancer cachexia through MSTN signaling pathway	more1	
+DataCite	10.6084/m9.figshare.7916024.v1	Additional file 3: of IMB0901 inhibits muscle atrophy induced by cancer cachexia through MSTN signaling pathway	more1	
+DataCite	10.6084/m9.figshare.7916009	Additional file 1: of IMB0901 inhibits muscle atrophy induced by cancer cachexia through MSTN signaling pathway	more1	
+DataCite	10.17615/xchp-5713	Chemotherapy-induced muscle wasting: Association with NF-κB and cancer cachexia	more1	
+DataCite	10.17615/aazx-7x75	Metabolic derangements in the gastrocnemius and the effect of Compound A therapy in a murine model of cancer cachexia	more1	
+DataCite	10.17615/w7h3-g006	NF-κB-induced loss of MyoD messenger RNA: Possible role in muscle decay and cachexia	more1	
+DataCite	10.17615/2sfm-b927	Screening for Pre-Cachexia in Non-Small Cell Lung Cancer: the Tools We Have, the Tools We Need	more1	
+DataCite	10.6084/m9.figshare.24658881.v1	Diet-induced obesity does not exacerbate cachexia in male mice bearing Lewis-Lung Carcinoma tumors - Supplemental Data	more1	
+DataCite	10.6084/m9.figshare.24658881	Diet-induced obesity does not exacerbate cachexia in male mice bearing Lewis-Lung Carcinoma tumors - Supplemental Data	more1	
+DataCite	10.20381/ruor-29893	The Role of PARylation in Skeletal Muscle During the Development of Cancer Cachexia	more1	
+DataCite	10.6084/m9.figshare.23694558.v1	Cancer-cell-secreted miR-204-5p induces leptin signaling pathway in white adipose tissue to promote cancer-associated cachexia	more1	
+DataCite	10.6084/m9.figshare.23694558	Cancer-cell-secreted miR-204-5p induces leptin signaling pathway in white adipose tissue to promote cancer-associated cachexia	more1	
+DataCite	10.48448/spw0-q126	The Impact of Cancer-induced Cachexia on the Neuromuscular Synapse	more1	
+DataCite	10.6084/m9.figshare.24198753	Supplementary Material for: The cancer cachexia index can be used to prognostically predict patients with gastric cancer undergoing gastrectomy	more1	
+DataCite	10.6084/m9.figshare.c.6683971.v1	S100A8, S100A9 and S100A8/A9 heterodimer as novel cachexigenic factors for pancreatic cancer-induced cachexia	more1	
+DataCite	10.6084/m9.figshare.c.6683971	S100A8, S100A9 and S100A8/A9 heterodimer as novel cachexigenic factors for pancreatic cancer-induced cachexia	more1	
+DataCite	10.6084/m9.figshare.c.6581776	The effect of Mediterranean diet on nutritional status, muscle mass and strength, and inflammatory factors in patients with colorectal cancer-induced cachexia: study protocol for a randomized clinical trial	more1	
+DataCite	10.6084/m9.figshare.c.6581776.v1	The effect of Mediterranean diet on nutritional status, muscle mass and strength, and inflammatory factors in patients with colorectal cancer-induced cachexia: study protocol for a randomized clinical trial	more1	
+DataCite	10.15151/esrf-es-1066899699	X-ray diffraction imaging of cachectic human muscle	more1	
+DataCite	10.18130/v3-k7e8-qy61	IL-1R drives acute disease tolerance, liver and skeletal muscle fibrosis, and sustained cachexia during T. gondii infection	more1	
+DataCite	10.17192/z2022.0291	Molekularbiologische und immunhistologische Leberveränderungen beim Mausmodell eines Kachexie-induzierenden Pankreas-Karzinoms: Effekte einer Monoaminoxidase-A-Inhibition	more1	
+DataCite	10.4225/03/58b3a7a71a436	Targeting activins to counteract muscle wasting and cachexia	more1	
+DataCite	10.7912/c2/2977	Musculoskeletal Effects of Oncostatin M in Pancreatic Cancer Cachexia	more1	
+DataCite	10.25365/thesis.37573	Investigation of proteome alterations characteristic for tumor associated cachexia	more1	
+DataCite	10.6084/m9.figshare.c.5999022.v1	“I want to get myself as fit as I can and not die just yet” – Perceptions of exercise in people with advanced cancer and cachexia: a qualitative study	more1	
+DataCite	10.6084/m9.figshare.c.5999022	“I want to get myself as fit as I can and not die just yet” – Perceptions of exercise in people with advanced cancer and cachexia: a qualitative study	more1	
+DataCite	10.20381/ruor-6533	The Role of CCAAT/Enhancer Binding Protein Beta (C/EBPβ) in Skeletal Muscle Satellite Cells after Injury and in Cancer Cachexia	more1	
+DataCite	10.6084/m9.figshare.14883183	Cancer cachexia skeletal muscle proteome of mice	more1	
+DataCite	10.7912/c2/2772	Distinct cachexia phenotypes and the importance of adipose tissue loss on survival of patients with advanced pancreatic cancer on FOLFIRINOX chemotherapy	more1	
+DataCite	10.7912/c2/2771	GDF11 mediates cardiac and skeletal muscle dysfunction and cachexia	more1	
+DataCite	10.7912/c2/1915	Tumor, Fat and Skeletal Muscle Crosstalk via IL-6R Trans-Signaling Mediates Pancreatic Cancer Cachexia	more1	
+DataCite	10.48780/publications.aston.ac.uk.00015707	Mechanism of muscle protein degradation in Cancer Cachexia	more1	
+DataCite	10.48780/publications.aston.ac.uk.00012620	Mechanism of protein catobolism in skeletal muscle during cancer cachexia	more1	
+DataCite	10.48780/publications.aston.ac.uk.00012612	Inhibitors of lipolysis in tumor-induced cachexia	more1	
+DataCite	10.48780/publications.aston.ac.uk.00012595	Mechanisms of tumour-induced cachexia	more1	
+DataCite	10.48780/publications.aston.ac.uk.00012508	Catabolic factors in tumour-induced cachexia	more1	
+DataCite	10.48780/publications.aston.ac.uk.00012357	Second messenger pathways in the action of cachectic factors	more1	
+DataCite	10.48780/publications.aston.ac.uk.00011063	Investigation into the mechanisms responsible for muscle atrophy in cancer cachexia	more1	
+DataCite	10.48780/publications.aston.ac.uk.00011059	Cellular signalling pathways involved in muscle atrophy in cancer cachexia	more1	
+DataCite	10.48780/publications.aston.ac.uk.00011043	Purification and characterisation of two cancer cachexia factors	more1	
+DataCite	10.48780/publications.aston.ac.uk.00010996	The mode of action of a lipid mobilising factor in cancer cachexia	more1	
+DataCite	10.17169/refubium-32532	MT‐102 prevents tissue wasting and improves survival in a rat model of severe cancer cachexia	more1	
+DataCite	10.7912/c2/80	Deep Proteome Profiling in the Progression of Pancreatic Ductal Adenocarcinoma-Associated Cachexia	more1	
+DataCite	10.7488/era/1340	Characterisation and mechanisms of altered body composition and tissue wasting in cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.c.5487829	Effect of cachexia on bone turnover in cancer patients: a case-control study	more1	
+DataCite	10.6084/m9.figshare.c.5487829.v1	Effect of cachexia on bone turnover in cancer patients: a case-control study	more1	
+DataCite	10.26253/heal.uth.12496	Επιγενετικοί μηχανισμοί και σαρκοπενία στον καρκίνο	more1	
+DataCite	10.25592/uhhfdm.8996	Pro-cachectic factors link experimental and human chronic kidney disease to skeletal muscle wasting programs	more1	
+DataCite	10.25592/uhhfdm.8997	Pro-cachectic factors link experimental and human chronic kidney disease to skeletal muscle wasting programs	more1	
+DataCite	10.6084/m9.figshare.c.5427371	Clinical significance of the cachexia index in patients with small cell lung cancer	more1	
+DataCite	10.6084/m9.figshare.c.5427371.v1	Clinical significance of the cachexia index in patients with small cell lung cancer	more1	
+DataCite	10.17169/refubium-2266	Cachexia as a common characteristic in multiple chronic disease	more1	
+DataCite	10.6084/m9.figshare.c.5326102	Rheumatoid cachexia: the underappreciated role of myoblast, macrophage and fibroblast interplay in the skeletal muscle niche	more1	
+DataCite	10.6084/m9.figshare.c.5326102.v1	Rheumatoid cachexia: the underappreciated role of myoblast, macrophage and fibroblast interplay in the skeletal muscle niche	more1	
+DataCite	10.6084/m9.figshare.c.5261185.v1	Vochysia tucanorum Mart. butanol fraction presents antitumoral activity in vivo and prevents the installation of cachexia in solid Ehrlich tumor model	more1	
+DataCite	10.6084/m9.figshare.c.5261185	Vochysia tucanorum Mart. butanol fraction presents antitumoral activity in vivo and prevents the installation of cachexia in solid Ehrlich tumor model	more1	
+DataCite	10.17192/z2020.0260	Veränderungen des Skelettmuskels bei Tumorkachexie Morphologische, metabolische und Genexpressions-Analyse des humanen Musculus rectus abdominis	more1	
+DataCite	10.6084/m9.figshare.12994511.v1	Comparative plasma proteomics in muscle atrophy during cancer-cachexia and disuse: the search for atrokines. Excel Workbook of all Proteomics data	more1	
+DataCite	10.6084/m9.figshare.12994511	Comparative plasma proteomics in muscle atrophy during cancer-cachexia and disuse: the search for atrokines. Excel Workbook of all Proteomics data	more1	
+DataCite	10.6084/m9.figshare.12994499.v1	Comparative plasma proteomics in muscle atrophy during cancer-cachexia and disuse: the search for atrokines. Scaffold Viewer File	more1	
+DataCite	10.6084/m9.figshare.12994499	Comparative plasma proteomics in muscle atrophy during cancer-cachexia and disuse: the search for atrokines. Scaffold Viewer File	more1	
+DataCite	10.1594/ecr2008/b-710	Morphology, metabolism, microcirculation, and strength of skeletal muscles in cancer-related cachexia	more1	
+DataCite	10.7912/c2z37t	Distinct cachexia phenotypes and the importance of adipose tissue loss on survival of patients with advanced pancreatic cancer on FOLFIRINOX chemotherapy	more1	
+DataCite	10.24398/a.33.2014	Denutrition, sarcopenia, cachexia and osteoporosis	more1	
+DataCite	10.7912/c2sc71	GDF11 mediates cardiac and skeletal muscle dysfunction and cachexia	more1	
+DataCite	10.18143/jisanh_v3i3_1246	Positive effects of resistance exercise training on cachexia-associated muscle waste, inflammation and oxidative stress in walker-256 tumor-bearing rats.	more1	
+DataCite	10.17169/refubium-23569	Megestrol acetate improves cardiac function in a model of cancer cachexia- induced cardiomyopathy by autophagic modulation	more1	
+DataCite	10.6084/m9.figshare.5720986.v1	Microbiological, Physicochemical, and Histological Analyses of Broiler Carcasses with Cachexia	more1	
+DataCite	10.6084/m9.figshare.5720986	Microbiological, Physicochemical, and Histological Analyses of Broiler Carcasses with Cachexia	more1	
+DataCite	10.6084/m9.figshare.8275313.v1	Shedding new light on cancer management - a renewed focus on cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.8275313	Shedding new light on cancer management - a renewed focus on cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.c.4960364.v1	Heme metabolism genes Downregulated in COPD Cachexia	more1	
+DataCite	10.6084/m9.figshare.c.4960364	Heme metabolism genes Downregulated in COPD Cachexia	more1	
+DataCite	10.5281/zenodo.3633102	THE EFFECT OF OPHIOCEPHALUS STRIATUS EXTRACT ON IL-6 SERUM LEVELS IN PATIENTS WITH CANCER CACHEXIA	more1	
+DataCite	10.5281/zenodo.3633103	THE EFFECT OF OPHIOCEPHALUS STRIATUS EXTRACT ON IL-6 SERUM LEVELS IN PATIENTS WITH CANCER CACHEXIA	more1	
+DataCite	10.17169/refubium-6901	Vergleich der Einflussnahme herzinsuffizienzbedingter sowie tumorassoziierter Kachexie auf Parameter der kardialen Morphologie und Funktion im Rattenmodell	more1	
+DataCite	10.17169/refubium-221	Der Einfluss des neuartigen Aldosteronantagonisten MYO 302 auf Gewichtsverlauf, Körperzusammensetzung, Spontanaktivität und Herzfunktion im Rattenmodell der Tumor-Kachexie	more1	
+DataCite	10.18154/rwth-2019-07041	Conditional gene targeting of Hif1a reveals an unexpected protective role of myeloid cells in liver cancer cachexia	more1	
+DataCite	10.6084/m9.figshare.c.4514558.v1	It’s more than low BMI: prevalence of cachexia and associated mortality in COPD	more1	
+DataCite	10.6084/m9.figshare.c.4514558	It’s more than low BMI: prevalence of cachexia and associated mortality in COPD	more1	
+DataCite	10.17615/h9g8-mk54	Post-translationally modified muscle-specific ubiquitin ligases as circulating biomarkers in experimental cancer cachexia	more1	
+DataCite	10.13023/etd.2019.238	Pyocyanin, a Virulence Factor Produced by Sepsis-Causing Pseudomonas aeruginosa, Promoted Adipose Wasting and Cachexia	more1	
+DataCite	10.34675/l34230	Settlement of lawsuit with nonexclusive patent license and sublicense to make, have made, use, sell, offer, import and sublicense pharmaceutical products containing the IGF-1 and IGFBP-3 insulin-like growth factors, including in co-administration with licensee's mecasermin rinfabate product known as 'Iplex,' for certain permitted indications including treatment by growth hormone of HIV patients with wasting or cachexia, myotonic muscular dystrophy, HIV related adipose redistribution syndrome, retinopathy of prematurity, recovery from burns and trauma, and hip fracture, but excluding certain diabetes products.	more1	
+DataCite	10.34675/l34228	Settlement of lawsuit with nonexclusive patent license and sublicense to make, have made, use, sell, offer and import pharmaceutical products containing the IGF-1 and IGFBP-3 insulin-like growth factors, including in co-administration with licensee's mecasermin rinfabate product known as 'Iplex,' to treat certain indications on a named patient basis, including myotonic muscular dystrophy, HIV related adipose redistribution syndrome, retinopathy of prematurity, recovery from burns and trauma, and hip fracture, and Lou Gehrig's disease (ALS), and off-label sales for permitted indications including treatment by growth hormone of HIV patients with wasting or cachexia.	more1	
+DataCite	10.6084/m9.figshare.c.4759106	Withaferin A ameliorates ovarian cancer-induced cachexia and proinflammatory signaling	more1	
+DataCite	10.6084/m9.figshare.c.4759106.v1	Withaferin A ameliorates ovarian cancer-induced cachexia and proinflammatory signaling	more1	
+DataCite	10.6084/m9.figshare.c.4315556.v1	Pharmacological management of cachexia in adult cancer patients: a systematic review of clinical trials	more1	
+DataCite	10.6084/m9.figshare.c.4315556	Pharmacological management of cachexia in adult cancer patients: a systematic review of clinical trials	more1	
+DataCite	10.7488/era/483	Critical assessment of computed tomography as a valid means of muscular body composition analysis in cancer cachexia	more1	

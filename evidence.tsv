@@ -1,0 +1,33 @@
+类别	来源	标本与设计	核查结果	链接
+可复算	GSE221666	胃癌血浆外泌体，3 / 2	用 !Sample_description 对应 A154-01 至 05。成熟 5p 方向向上，双侧检验未达显著。原尺度 RPKM 均值比 8.03，中位数比 2.06。	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221666
+可复算	GSE75473	胰腺癌或结直肠癌，腹直肌，22 / 20	直接采用作者处理表 Attribute 列。43 条 GSM 记录中编号 7173 不在处理矩阵。两组中位数均为零，检出率 2/22 和 6/20。	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE75473
+可复算	GSE174128	胃癌腹部皮下脂肪，3 / 3	原始读数 136、16、264 对 1007、2102、1133。用 hsa- 开头的已知人 miRNA 总计数作分母，每百万计数归一化。CAC 更低，肿瘤分期也不同。	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE174128
+同一研究	Sun 等，2021，图 1e 和表 S5	胃癌皮下脂肪，追加 qPCR 验证	补表列出 hsa-miR-122-5p 及标准序列。图 1e 柱低于 NCAC 基准 1，未列该项精确 P。正文称另选 60 人，又写实际检测 50 份，无从确认每组有效人数。	https://pmc.ncbi.nlm.nih.gov/articles/PMC8465700/figure/Fig1/
+同一研究	PRJNA728468 追加文库	皮下脂肪，3 / 2	5 个追加短 RNA 文库，规范序列精确计数来自前次核查，本次核验标签并复算 CPM。CAC 较低。没有与前 6 份合并。	https://www.ebi.ac.uk/ena/browser/view/PRJNA728468
+同一研究	Ding 等，2025	胃肠道肿瘤皮下脂肪	文中再次指向 GSE174128，不能按论文数量增加独立测序队列数。	https://pmc.ncbi.nlm.nih.gov/articles/PMC12969430/
+直接测定	Krauss 等，2023，图 1C、3A、S1b	消化道癌肌肉、内脏脂肪、皮下脂肪	腹直肌 5p 较低但不显著，内脏脂肪 23 / 12 未显示该靶点显著升高。皮下脂肪也未报告 5p 显著升高。血清图 1B 的 P=0.0396 是与无癌对照比较。	https://pmc.ncbi.nlm.nih.gov/articles/PMC10235869/
+非独立	GSE254878	84 份人腹直肌 small RNA 样本	未见 84 例逐人临床标签。按原始文库名的数字后缀与 GSE75473 匹配到 34 例。探索性关联 20 / 14，CAC 更低。身份映射未经作者确认，不能视为独立重复。	https://www.nature.com/articles/s41586-025-09502-0
+缺少目标行	Li 等，2026	食管鳞癌患者血浆，每组 4 人测序，另有健康组	检查 10 份补充文件。差异候选和验证表未列出目标 5p，不能据此认定零表达。完整矩阵需向作者申请。	https://pmc.ncbi.nlm.nih.gov/articles/PMC13688428/
+缺少临床标签	GSE210546，Molfino 等	胃肠道癌患者血浆微囊泡与肌肉	两份原始矩阵都有 miRNA:hsa-miR-122-5p。论文表 S2、S3 为癌症与非癌对比。GEO 中 caco 编码区分癌症和对照，缺少个体恶病质状态及对应 6 个月减重等字段。	https://pmc.ncbi.nlm.nih.gov/articles/PMC10751434/
+缺少矩阵	Narasimhan 等，预印本	胰腺癌腹直肌，55 名患者及 18 名非癌对照	有体重变化资料。预印本声明发表后存入 GEO，未定位到能把全套 5p 定量与患者分组对应的公开记录。	https://www.medrxiv.org/content/10.1101/2025.09.02.25334959v1
+缺少矩阵	Kulyté 等，2014	胃肠道癌腹部皮下脂肪，10 / 11	检索到的芯片结果与验证列表未提供可核实的 5p 升高证据。未取得完整个体矩阵。	https://doi.org/10.1152/ajpendo.00249.2013
+缺少目标行	Steel 等，2026 会议摘要	转移性癌症血浆，30 / 30	完整摘要显示靶向 qPCR 仅检测 miR-23a、miR-451、miR-21。题目中的 miRNA profiling 容易引起误读。	https://doi.org/10.1136/jitc-2026-sitc2026.0040
+缺少目标行	Tambaro 等，2026	消化道癌血浆，按共识标准诊断	7 个候选 miRNA 的靶向检测不包括 miR-122-5p。	https://pmc.ncbi.nlm.nih.gov/articles/PMC13762101/
+缺少目标行	Tambaro 等，2024	消化道癌血浆，18 / 19	图 4 有直接比较，检测的 5 个候选未包括目标成熟体。	https://pmc.ncbi.nlm.nih.gov/articles/PMC11322970/
+分组不符	van de Worp 等，2020	非小细胞肺癌股外侧肌	754 个 miRNA 的芯片只比较了恶病质和健康人。后续有 NCAC 的验证仅测 6 个候选，未见目标。	https://pmc.ncbi.nlm.nih.gov/articles/PMC7113505/
+分组不符	Xu 等，2025	胰腺癌血浆 EV	测序为 10 名患者对 10 名健康对照。无法用于带瘤 CAC、NCAC 比较。	https://pmc.ncbi.nlm.nih.gov/articles/PMC12499426/
+分组不符	Iresjö 等，2026	胰腺癌血浆，2083 个 miRNA	按考虑手术、疾病进展或献血者比较，不能把时间点视为 CAC 诊断。	https://doi.org/10.1093/bjs/znag093.140
+分组不符	Tambaro 等，2026，脂肪研究	胃肠道癌皮下和内脏脂肪	按 CT 脂肪量分层，未找到可用的 5p 和逐例恶病质分组。	https://pubmed.ncbi.nlm.nih.gov/41866269/
+测量不符	GSE130563	胰腺癌腹直肌，表达芯片	406906_at 反映 MIR122 区域探针信号，矩阵不提供独立的成熟 miR-122-5p 定量。	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE130563
+测量不符	HRA003574	肺腺癌皮下脂肪，4 / 3	单细胞转录组，登记信息未提供成熟小 RNA 定量。	https://ngdc.cncb.ac.cn/gsa-human/browse/HRA003574
+测量不符	CCAtlas	人和小鼠肌肉及白色脂肪组织	10 个 RNA 工作簿逐个核对 MD5 后检索。人腹直肌有 MIR122HG，均未检到成熟 5p 标识或标准序列。	https://zenodo.org/records/17646835
+动物	Gomes 等，2021	CT26 恶病质和 MMTV-PyMT 非恶病质模型	研究识别了两种表型，肌肉和血清的靶向 myomiR 检测未包括 miR-122-5p。	https://pmc.ncbi.nlm.nih.gov/articles/PMC8616427/
+动物	GSE173202，Miao 等	C26 和 MC38	模型有恶病质诱导能力差异。测序样本是细胞培养外泌体，不能代替两组小鼠的血浆或组织。	https://pmc.ncbi.nlm.nih.gov/articles/PMC8141664/
+动物	GSE165531	C26 小鼠血浆微囊泡	已检出 mmu-miR-122-5p，正常对照未荷瘤。	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165531
+动物	GSE145393	LLC 小鼠肌肉	有 miRNA 测序，对照未荷瘤。	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145393
+动物	GSE185118	LLC 荷瘤小鼠血浆外泌体	按 gp49B 与 WT 分组，每组 2 个混池，缺乏对应 CAC 和 NCAC 表型。	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE185118
+动物	GSE120593	小鼠腓肠肌 miRNA 芯片	有对照、恶病质与药物治疗三组，治疗组未标记为非恶病质荷瘤组。	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120593
+动物	Ruan 等，2023	乳腺癌小鼠肌肉	比较肿瘤 EV 释放或 miRNA 干预。表达图缺少同批受试动物的明确 CAC 与 NCAC 临床等价标签。	https://pmc.ncbi.nlm.nih.gov/articles/PMC10481655/
+动物	Park 等，2026	犬血清	研究癌症和恶病质两种状态，未找到限定两组均患癌且检测目标 5p 的公开结果。	https://pmc.ncbi.nlm.nih.gov/articles/PMC13399023/
+动物	PRJNA1204180	裸鼹鼠，包含肌肉 miRNA	慢性负荷相关的消耗表型，缺少两组均荷瘤的条件。	https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1204180
+血清旁证	Karlsen 等，2025	不可切除的局部晚期或转移性结直肠癌，94 / 74	表 S2A 总体不显著。表 S2D 同时改变恶病质与炎症状态，名义 P 小于 0.05，BH 校正未达显著。只取得作者模型的汇总值。	https://www.mdpi.com/1718-7729/32/11/620

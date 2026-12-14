@@ -1,0 +1,93 @@
+﻿dataset	tissue	GSM	sample_id	group	miRNA	expression	unit	raw_count	denominator	group_source	related_id
+GSE221666	plasma exosomes	GSM6892276	A154-01	NCAC	hsa-miR-122-5p	5526.34051951778	RPKM			GEO	
+GSE221666	plasma exosomes	GSM6892277	A154-02	NCAC	hsa-miR-122-5p	14683.6795228028	RPKM			GEO	
+GSE221666	plasma exosomes	GSM6892278	A154-03	CAC	hsa-miR-122-5p	214775.233056563	RPKM			GEO	
+GSE221666	plasma exosomes	GSM6892279	A154-04	CAC	hsa-miR-122-5p	7925.50217727101	RPKM			GEO	
+GSE221666	plasma exosomes	GSM6892280	A154-05	CAC	hsa-miR-122-5p	20780.1198696564	RPKM			GEO	
+GSE75473	rectus abdominis	GSM1955608	3003	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955609	3005	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955625	3053	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955610	4093	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955611	4219	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955612	5100	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955613	5128	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955614	5134	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955626	5159	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955615	5186	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955616	5211	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955617	6170	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955618	6181	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955633	6189	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955619	7056	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955635	7100	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955620	7147	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955638	7156	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955622	7180	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955623	7183	CAC	hsa-miR-122-5p	265.576	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955646	7308	CAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955624	7455	CAC	hsa-miR-122-5p	304.457	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955627	2066	NCAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955628	3016	NCAC	hsa-miR-122-5p	130.46	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955629	3027	NCAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955630	6142	NCAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955631	6144	NCAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955632	6147	NCAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955634	7050	NCAC	hsa-miR-122-5p	121.892	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955636	7135	NCAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955637	7139	NCAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955639	7192	NCAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955640	7212	NCAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955641	7227	NCAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955642	7245	NCAC	hsa-miR-122-5p	243.829	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955643	7254	NCAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955644	7257	NCAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955645	7288	NCAC	hsa-miR-122-5p	104.908	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955647	7347	NCAC	hsa-miR-122-5p	130.21	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955648	7353	NCAC	hsa-miR-122-5p	119.421	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955649	7359	NCAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE75473	rectus abdominis	GSM1955650	7409	NCAC	hsa-miR-122-5p	0.0	RPKM			matrix Attribute	
+GSE174128	subcutaneous adipose	GSM5287691	cachexia1	CAC	hsa-miR-122-5p	12.000216356841962	CPM_known_hsa	136	11333129	GEO	
+GSE174128	subcutaneous adipose	GSM5287692	cachexia2	CAC	hsa-miR-122-5p	1.5123801072485448	CPM_known_hsa	16	10579351	GEO	
+GSE174128	subcutaneous adipose	GSM5287693	cachexia3	CAC	hsa-miR-122-5p	24.096785835617204	CPM_known_hsa	264	10955818	GEO	
+GSE174128	subcutaneous adipose	GSM5287694	noncachexia1	NCAC	hsa-miR-122-5p	78.31142220697296	CPM_known_hsa	1007	12858916	GEO	
+GSE174128	subcutaneous adipose	GSM5287695	noncachexia2	NCAC	hsa-miR-122-5p	200.77474983389757	CPM_known_hsa	2102	10469444	GEO	
+GSE174128	subcutaneous adipose	GSM5287696	noncachexia3	NCAC	hsa-miR-122-5p	75.36510334963627	CPM_known_hsa	1133	15033483	GEO	
+GSE174128+	subcutaneous adipose	GSM6696667	Deadapator Cachexia4	CAC	hsa-miR-122-5p	41.423428791878216	CPM_exact_mature	249	6011091	GEO, archived counts	SRR22091138
+GSE174128+	subcutaneous adipose	GSM6696668	Deadapator Cachexia5	CAC	hsa-miR-122-5p	22.434285443346827	CPM_exact_mature	141	6285023	GEO, archived counts	SRR22091140
+GSE174128+	subcutaneous adipose	GSM6696669	Deadapator Cachexia6	CAC	hsa-miR-122-5p	44.562431533934074	CPM_exact_mature	309	6934092	GEO, archived counts	SRR22091141
+GSE174128+	subcutaneous adipose	GSM6696670	Deadaptor Noncachexia4	NCAC	hsa-miR-122-5p	109.04431218521148	CPM_exact_mature	567	5199721	GEO, archived counts	SRR22091143
+GSE174128+	subcutaneous adipose	GSM6696671	Deadaptor Noncachexia5	NCAC	hsa-miR-122-5p	148.13083709977366	CPM_exact_mature	895	6041956	GEO, archived counts	SRR22091145
+GSE254878*	rectus abdominis	GSM8059576	AB_6	NCAC	hsa-miR-122-5p	103.38565546505565	CPM_miRNA	23	222468	inferred overlap with GSE75473	3016
+GSE254878*	rectus abdominis	GSM8059573	AB_3	NCAC	hsa-miR-122-5p	0.0	CPM_miRNA	0	84634	inferred overlap with GSE75473	2066
+GSE254878*	rectus abdominis	GSM8059574	AB_4	CAC	hsa-miR-122-5p	32.77721328132682	CPM_miRNA	2	61018	inferred overlap with GSE75473	3005
+GSE254878*	rectus abdominis	GSM8059579	AB_9	NCAC	hsa-miR-122-5p	0.0	CPM_miRNA	0	88019	inferred overlap with GSE75473	3027
+GSE254878*	rectus abdominis	GSM8059583	AB_13	CAC	hsa-miR-122-5p	0.0	CPM_miRNA	0	223630	inferred overlap with GSE75473	3053
+GSE254878*	rectus abdominis	GSM8059591	AB_21	CAC	hsa-miR-122-5p	0.0	CPM_miRNA	0	54735	inferred overlap with GSE75473	4219
+GSE254878*	rectus abdominis	GSM8059589	AB_19	CAC	hsa-miR-122-5p	23.31654542063048	CPM_miRNA	1	42888	inferred overlap with GSE75473	4093
+GSE254878*	rectus abdominis	GSM8059597	AB_27	CAC	hsa-miR-122-5p	0.0	CPM_miRNA	0	117914	inferred overlap with GSE75473	5100
+GSE254878*	rectus abdominis	GSM8059599	AB_29	CAC	hsa-miR-122-5p	0.0	CPM_miRNA	0	87075	inferred overlap with GSE75473	5128
+GSE254878*	rectus abdominis	GSM8059601	AB_31	CAC	hsa-miR-122-5p	0.0	CPM_miRNA	0	132226	inferred overlap with GSE75473	5134
+GSE254878*	rectus abdominis	GSM8059607	AB_37	CAC	hsa-miR-122-5p	9.303104445953615	CPM_miRNA	1	107491	inferred overlap with GSE75473	5211
+GSE254878*	rectus abdominis	GSM8059604	AB_34	CAC	hsa-miR-122-5p	10.922336724718887	CPM_miRNA	2	183111	inferred overlap with GSE75473	5159
+GSE254878*	rectus abdominis	GSM8059610	AB_40	NCAC	hsa-miR-122-5p	0.0	CPM_miRNA	0	110976	inferred overlap with GSE75473	6142
+GSE254878*	rectus abdominis	GSM8059612	AB_42	NCAC	hsa-miR-122-5p	16.77345768056627	CPM_miRNA	1	59618	inferred overlap with GSE75473	6144
+GSE254878*	rectus abdominis	GSM8059617	AB_47	CAC	hsa-miR-122-5p	0.0	CPM_miRNA	0	64584	inferred overlap with GSE75473	6170
+GSE254878*	rectus abdominis	GSM8059627	AB_57	NCAC	hsa-miR-122-5p	5.22665384394257	CPM_miRNA	1	191327	inferred overlap with GSE75473	7050
+GSE254878*	rectus abdominis	GSM8059628	AB_58	CAC	hsa-miR-122-5p	0.0	CPM_miRNA	0	81185	inferred overlap with GSE75473	7056
+GSE254878*	rectus abdominis	GSM8059630	AB_60	CAC	hsa-miR-122-5p	3.8570723278202914	CPM_miRNA	1	259264	inferred overlap with GSE75473	7100
+GSE254878*	rectus abdominis	GSM8059633	AB_63	CAC	hsa-miR-122-5p	0.0	CPM_miRNA	0	62785	inferred overlap with GSE75473	7147
+GSE254878*	rectus abdominis	GSM8059634	AB_64	CAC	hsa-miR-122-5p	5.811115501731712	CPM_miRNA	1	172084	inferred overlap with GSE75473	7156
+GSE254878*	rectus abdominis	GSM8059637	AB_67	CAC	hsa-miR-122-5p	37.51247289723833	CPM_miRNA	5	133289	inferred overlap with GSE75473	7183
+GSE254878*	rectus abdominis	GSM8059638	AB_68	NCAC	hsa-miR-122-5p	0.0	CPM_miRNA	0	44107	inferred overlap with GSE75473	7227
+GSE254878*	rectus abdominis	GSM8059635	AB_65	CAC	hsa-miR-122-5p	11.003884371183027	CPM_miRNA	1	90877	inferred overlap with GSE75473	7180
+GSE254878*	rectus abdominis	GSM8059642	AB_72	NCAC	hsa-miR-122-5p	6.212221925416063	CPM_miRNA	1	160973	inferred overlap with GSE75473	7257
+GSE254878*	rectus abdominis	GSM8059640	AB_70	NCAC	hsa-miR-122-5p	48.677493352479814	CPM_miRNA	8	164347	inferred overlap with GSE75473	7245
+GSE254878*	rectus abdominis	GSM8059641	AB_71	NCAC	hsa-miR-122-5p	0.0	CPM_miRNA	0	63918	inferred overlap with GSE75473	7254
+GSE254878*	rectus abdominis	GSM8059644	AB_74	CAC	hsa-miR-122-5p	0.0	CPM_miRNA	0	107389	inferred overlap with GSE75473	7308
+GSE254878*	rectus abdominis	GSM8059647	AB_77	NCAC	hsa-miR-122-5p	75.16939961126683	CPM_miRNA	7	93123	inferred overlap with GSE75473	7353
+GSE254878*	rectus abdominis	GSM8059648	AB_78	NCAC	hsa-miR-122-5p	0.0	CPM_miRNA	0	368145	inferred overlap with GSE75473	7359
+GSE254878*	rectus abdominis	GSM8059652	AB_82	CAC	hsa-miR-122-5p	93.1885028684586	CPM_miRNA	16	171695	inferred overlap with GSE75473	7455
+GSE254878*	rectus abdominis	GSM8059643	AB_73	NCAC	hsa-miR-122-5p	255.38017267628598	CPM_miRNA	52	203618	inferred overlap with GSE75473	7288
+GSE254878*	rectus abdominis	GSM8059613	AB_43	NCAC	hsa-miR-122-5p	7.459374382270559	CPM_miRNA	2	268119	inferred overlap with GSE75473	6147
+GSE254878*	rectus abdominis	GSM8059619	AB_49	CAC	hsa-miR-122-5p	16.22270529833555	CPM_miRNA	2	123284	inferred overlap with GSE75473	6181
+GSE254878*	rectus abdominis	GSM8059621	AB_51	CAC	hsa-miR-122-5p	9.578544061302683	CPM_miRNA	1	104400	inferred overlap with GSE75473	6189

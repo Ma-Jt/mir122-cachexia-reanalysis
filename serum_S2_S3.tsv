@@ -1,0 +1,6 @@
+﻿table	row	description	miRNA	log2FC	fold_change	logCPM	P	FDR_BH
+Table S2A.xlsx	50	Table S2A. Differentially expressed miRNAs when comparing patients with versus without cachexia	hsa-miR-122-5p	0.388403309174606	1.308943939017025	15.2132221700475	0.053516087008695	0.343869325034594
+Table S2B.xlsx	140	Table S2B. Differentially expressed miRNAs when comparing cachectic patients with inflammation versus cachectic patients without inflammation	hsa-miR-122-5p	0.384432653610645	1.3053463527475573	15.2132221700475	0.151637166329831	0.334265870303715
+Table S2C.xlsx	107	Table S2C. Differentially expressed miRNAs when comparing cachectic patients with inflammation versus non-cachectic patients with inflammation	hsa-miR-122-5p	0.557552319114162	1.4717700881741242	15.2132221700475	0.0753366445509965	0.218766025523086
+Table S2D.xlsx	68	Table S2D. Differentially expressed miRNAs when comparing cachectic patients with inflammation versus non-cachectic patients without inflammation	hsa-miR-122-5p	0.560570688982853	1.4748525114766544	15.2132221700475	0.0290661138708519	0.135045636753804
+Table S3.xlsx	94	Table S3. Differentially expressed miRNAs when comparing cachectic patients with inflammation versus all other patients	hsa-miR-122-5p	0.500851887235889	1.4150488783691675	15.2132221700475	0.021206382654358	0.0703772259518254
