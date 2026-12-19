@@ -1,5 +1,19 @@
 # 癌症恶病质与成熟 miR-122-5p · 跨库复核
 
+**[下载单文件报告 ↓](https://github.com/Ma-Jt/mir122-cachexia-reanalysis/releases/latest/download/miR122-Cachexia.html)**　·　[在线阅读](https://ma-jt.github.io/mir122-cachexia-reanalysis/)　·　[查看 Releases](https://github.com/Ma-Jt/mir122-cachexia-reanalysis/releases/latest)
+
+**miR122-Cachexia.html**（49 KiB）　下载后用浏览器打开，正文和图表可离线阅读。外部来源需要联网。
+
+[![跨库复核报告和逐样本图](showcase/report.png)](https://ma-jt.github.io/mir122-cachexia-reanalysis/)
+
+## 阅读提示
+
+从血浆逐样本图开始，按标本类型对照各队列的表达值、分组统计和筛查依据。
+
+阅读时留意小样本、偏高的单个观测值和跨研究重复患者。标有追加文库或匹配记录的行不能直接合并为独立受试者。
+
+## 原始文档与数据
+
 - 分析助手为 `gpt-6.3-astra`
 - 产出主题为恶病质与非恶病质分组的公共队列筛查、表达矩阵、逐样本汇总和复算
 - 主要文件为 [miR122_CAC_report.html](miR122_CAC_report.html)

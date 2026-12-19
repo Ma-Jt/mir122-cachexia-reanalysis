@@ -1,0 +1,42 @@
+name: Publish v1.0.0
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-v1.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'Ma-Jt/mir122-cachexia-reanalysis' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify the finished file and publish the first stable release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if gh release view v1.0.0 -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo 'v1.0.0 already exists. Leaving it intact.'
+            exit 0
+          fi
+          curl --fail --silent --show-error --retry 3 -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/contents/docs/index.html?ref=$GITHUB_SHA" > 'miR122-Cachexia.html'
+          echo '306c332687ec807de70b4f4a2f19a64b9b4e3cc02410ccbd47d763b88cd91b94  miR122-Cachexia.html' | sha256sum --check
+          cat > notes.md <<'NOTES'
+          **[miR122-Cachexia.html](https://github.com/Ma-Jt/mir122-cachexia-reanalysis/releases/download/v1.0.0/miR122-Cachexia.html)**（49 KiB）
+          
+          下载后用浏览器打开，正文和图表可离线阅读。外部来源需要联网。
+          
+          从血浆逐样本图开始，按标本类型对照各队列的表达值、分组统计和筛查依据。
+          
+          [在线阅读](https://ma-jt.github.io/mir122-cachexia-reanalysis/)　·　[图文介绍](https://github.com/Ma-Jt/mir122-cachexia-reanalysis#readme)
+          
+          <details><summary>SHA-256</summary>
+          
+          `306c332687ec807de70b4f4a2f19a64b9b4e3cc02410ccbd47d763b88cd91b94`
+          
+          </details>
+          NOTES
+          gh release create v1.0.0 'miR122-Cachexia.html' --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title '癌症恶病质与成熟 miR-122-5p · 跨库复核 · v1.0.0' --notes-file notes.md
